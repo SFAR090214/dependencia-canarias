@@ -26,3 +26,9 @@ Serie mensual de la **cuantía media de las prestaciones económicas** por comun
 ## imserso_indicadores_CCAA.csv
 
 Indicadores comparables por comunidad y ciudad autónoma calculados a partir del informe mensual del IMSERSO (`estsisaad_AAAAMMDD.xlsx`, enero de 2023 a noviembre de 2026, falta marzo de 2023). Columnas: `mes;indicador;categoria;ambito;valor`. Lo lee el bloque VIII del dashboard (v6.1). Indicadores: `cuid_edad`, `cuid_parent` (personas cuidadoras por edad y parentesco, %), `sol_pob`, `sol_ppd` (solicitudes sobre población y población potencialmente dependiente, %), `resol_sol` y `grado_dist` (resoluciones de grado, %), `pia_pob`, `pia_ppd`, `efectiva`, `prest_tipo` (%), `ratio_prest` (prestaciones por persona con PIA), `intensidad` (horas al mes de ayuda a domicilio por grado), `tiempo` (días, media de 12 meses) y `pendientes` (personas pendientes 6 meses o más sin motivo de exclusión, por 1.000 solicitudes). Se genera con `work/imserso/extrae_hojas.py` e `indicadores_ccaa.py` de la carpeta de la tarea 38.
+
+## Actualización automática de los datos del IMSERSO
+
+- `imserso/xlsx/`: informes mensuales originales del IMSERSO (`estsisaad_AAAAMMDD.xlsx`), desde enero de 2023.
+- `scripts/imserso/`: `descarga.py` (busca en imserso.es los informes que falten y los descarga), `extrae_hojas.py` (pasa a formato largo las hojas por CCAA), `indicadores_ccaa.py` y `cuantias_ccaa.py` (generan `imserso_indicadores_CCAA.csv` e `imserso_cuantias_CCAA.csv` en la raíz). Son los mismos scripts que los de `work/imserso/` de la carpeta de la tarea 38. Las rutas se fijan con las variables `IMSERSO_XLSX`, `IMSERSO_LARGO` e `IMSERSO_SALIDA`.
+- `.github/workflows/imserso.yml`: GitHub Action diaria (06:30 UTC, y a mano con «Run workflow»). Si hay un informe nuevo, lo guarda, recalcula las dos series, deja una línea en `imserso/BITACORA_IMSERSO.md` y publica el cambio. Si no hay novedades no toca nada.
