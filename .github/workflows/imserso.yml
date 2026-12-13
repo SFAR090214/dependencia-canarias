@@ -1,11 +1,15 @@
 name: Datos IMSERSO por CCAA
-# Cada día comprueba si el IMSERSO ha publicado un nuevo informe mensual del SISAAD (estsisaad_AAAAMMDD.xlsx).
-# Si lo hay: lo guarda en imserso/xlsx/, recalcula las series por CCAA y las publica en la raíz del repositorio
-# (imserso_indicadores_CCAA.csv e imserso_cuantias_CCAA.csv), que lee el bloque VIII del dashboard.
+# Cada día comprueba si el IMSERSO ha publicado un informe mensual nuevo del SISAAD (estsisaad_AAAAMMDD.xlsx)
+# o ha corregido uno ya publicado (nueva URL, o cambio de contenido en los tres más recientes).
+# Si es así, procesa solo esos meses y actualiza imserso_indicadores_CCAA.csv e imserso_cuantias_CCAA.csv,
+# que lee el bloque VIII del dashboard. Los Excel se descargan en una carpeta temporal y no se guardan en el repositorio.
 on:
   schedule:
     - cron: '30 6 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/imserso/**', '.github/workflows/imserso.yml']
 permissions:
   contents: write
 concurrency:
@@ -22,25 +26,16 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install openpyxl==3.1.5
-      - name: Descargar informes nuevos
-        run: python scripts/imserso/descarga.py
-      - name: Recalcular series
-        env:
-          IMSERSO_XLSX: imserso/xlsx
-          IMSERSO_LARGO: imserso/largo
-          IMSERSO_SALIDA: .
-        run: |
-          if [ -s imserso/nuevos.txt ]; then
-            python scripts/imserso/extrae_hojas.py
-            python scripts/imserso/indicadores_ccaa.py
-            python scripts/imserso/cuantias_ccaa.py
-            ULT=$(ls imserso/xlsx | sort | tail -1)
-            echo "- $(date -u +%Y-%m-%d) — Nuevos: $(tr '\n' ' ' < imserso/nuevos.txt)· último informe: ${ULT} · series recalculadas" >> imserso/BITACORA_IMSERSO.md
-          fi
+      - name: Descargar, procesar y fusionar
+        run: python scripts/imserso/actualiza.py
       - name: Publicar
         run: |
-          rm -f imserso/nuevos.txt
+          MSG=$(cat imserso/commit.txt 2>/dev/null || true)
+          rm -f imserso/commit.txt
+          if [ -z "$MSG" ]; then echo "Sin informes nuevos ni corregidos"; exit 0; fi
           git config user.name "imserso-bot"
           git config user.email "imserso-bot@users.noreply.github.com"
-          git add imserso/xlsx imserso/BITACORA_IMSERSO.md imserso_indicadores_CCAA.csv imserso_cuantias_CCAA.csv 2>/dev/null || true
-          if git diff --cached --quiet; then echo "Sin informes nuevos"; else git commit -m "IMSERSO: informe mensual nuevo y series por CCAA recalculadas" && git push; fi
+          git add imserso/ESTADO.json imserso/BITACORA_IMSERSO.md imserso_indicadores_CCAA.csv imserso_cuantias_CCAA.csv
+          git commit -m "$MSG"
+          git pull --rebase origin main
+          git push
