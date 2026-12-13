@@ -797,6 +797,405 @@ mes;tipo_prestacion;ambito;grado;cuantia_media_eur;coef_variacion
 2023-02;PEVS teleasistencia;Total Nacional;Grado I;16.07;0.09
 2023-02;PEVS teleasistencia;Total Nacional;Grado II;16.3;0.09
 2023-02;PEVS teleasistencia;Total Nacional;Grado III;16.47;0.05
+2023-03;PE asistencia personal;Andalucía;Grado I;;
+2023-03;PE asistencia personal;Andalucía;Grado II;124.33;0.32
+2023-03;PE asistencia personal;Andalucía;Grado III;691.11;0.23
+2023-03;PE asistencia personal;Aragón;Grado I;;
+2023-03;PE asistencia personal;Aragón;Grado II;;
+2023-03;PE asistencia personal;Aragón;Grado III;;
+2023-03;PE asistencia personal;Asturias, Principado de;Grado I;252;0.11
+2023-03;PE asistencia personal;Asturias, Principado de;Grado II;369.31;0.13
+2023-03;PE asistencia personal;Asturias, Principado de;Grado III;622.85;0.11
+2023-03;PE asistencia personal;Balears, Illes;Grado I;;
+2023-03;PE asistencia personal;Balears, Illes;Grado II;;
+2023-03;PE asistencia personal;Balears, Illes;Grado III;;
+2023-03;PE asistencia personal;Canarias;Grado I;;
+2023-03;PE asistencia personal;Canarias;Grado II;;
+2023-03;PE asistencia personal;Canarias;Grado III;;
+2023-03;PE asistencia personal;Cantabria;Grado I;;
+2023-03;PE asistencia personal;Cantabria;Grado II;;
+2023-03;PE asistencia personal;Cantabria;Grado III;;
+2023-03;PE asistencia personal;Castilla - La Mancha;Grado I;427.18;0.27
+2023-03;PE asistencia personal;Castilla - La Mancha;Grado II;800;0
+2023-03;PE asistencia personal;Castilla - La Mancha;Grado III;904.79;0.46
+2023-03;PE asistencia personal;Castilla y León;Grado I;298.01;0.49
+2023-03;PE asistencia personal;Castilla y León;Grado II;506.64;0.54
+2023-03;PE asistencia personal;Castilla y León;Grado III;686.25;0.42
+2023-03;PE asistencia personal;Cataluña;Grado I;275.6;0.14
+2023-03;PE asistencia personal;Cataluña;Grado II;499.54;0.36
+2023-03;PE asistencia personal;Cataluña;Grado III;763.43;0.47
+2023-03;PE asistencia personal;Ceuta y Melilla;Grado I;;
+2023-03;PE asistencia personal;Ceuta y Melilla;Grado II;;
+2023-03;PE asistencia personal;Ceuta y Melilla;Grado III;;
+2023-03;PE asistencia personal;Comunitat Valenciana;Grado I;299.11;0.14
+2023-03;PE asistencia personal;Comunitat Valenciana;Grado II;1175.15;0.44
+2023-03;PE asistencia personal;Comunitat Valenciana;Grado III;1519.08;0.19
+2023-03;PE asistencia personal;Extremadura;Grado I;;
+2023-03;PE asistencia personal;Extremadura;Grado II;;
+2023-03;PE asistencia personal;Extremadura;Grado III;;
+2023-03;PE asistencia personal;Galicia;Grado I;300;0
+2023-03;PE asistencia personal;Galicia;Grado II;404.56;0.88
+2023-03;PE asistencia personal;Galicia;Grado III;584.99;0.53
+2023-03;PE asistencia personal;Madrid, Comunidad de;Grado I;;
+2023-03;PE asistencia personal;Madrid, Comunidad de;Grado II;368.32;0.17
+2023-03;PE asistencia personal;Madrid, Comunidad de;Grado III;520.31;0.33
+2023-03;PE asistencia personal;Murcia, Región de;Grado I;233.93;0
+2023-03;PE asistencia personal;Murcia, Región de;Grado II;;
+2023-03;PE asistencia personal;Murcia, Región de;Grado III;234.64;1.22
+2023-03;PE asistencia personal;Navarra, Comunidad Foral de;Grado I;537.6;0.2
+2023-03;PE asistencia personal;Navarra, Comunidad Foral de;Grado II;852.4;0.57
+2023-03;PE asistencia personal;Navarra, Comunidad Foral de;Grado III;1049.32;0.28
+2023-03;PE asistencia personal;País Vasco;Grado I;272.51;0.21
+2023-03;PE asistencia personal;País Vasco;Grado II;401.46;0.27
+2023-03;PE asistencia personal;País Vasco;Grado III;695.22;0.3
+2023-03;PE asistencia personal;Rioja, La;Grado I;;
+2023-03;PE asistencia personal;Rioja, La;Grado II;;
+2023-03;PE asistencia personal;Rioja, La;Grado III;;
+2023-03;PE asistencia personal;Total Nacional;Grado I;280.32;0.32
+2023-03;PE asistencia personal;Total Nacional;Grado II;435.27;0.45
+2023-03;PE asistencia personal;Total Nacional;Grado III;698.44;0.36
+2023-03;PE cuidados entorno familiar;Andalucía;Grado I;147.64;0.23
+2023-03;PE cuidados entorno familiar;Andalucía;Grado II;269.16;0.14
+2023-03;PE cuidados entorno familiar;Andalucía;Grado III;396.1;0.12
+2023-03;PE cuidados entorno familiar;Aragón;Grado I;113.52;0.3
+2023-03;PE cuidados entorno familiar;Aragón;Grado II;202.33;0.3
+2023-03;PE cuidados entorno familiar;Aragón;Grado III;326.96;0.14
+2023-03;PE cuidados entorno familiar;Asturias, Principado de;Grado I;102.4;0.41
+2023-03;PE cuidados entorno familiar;Asturias, Principado de;Grado II;180.41;0.41
+2023-03;PE cuidados entorno familiar;Asturias, Principado de;Grado III;256.73;0.41
+2023-03;PE cuidados entorno familiar;Balears, Illes;Grado I;142.96;0.14
+2023-03;PE cuidados entorno familiar;Balears, Illes;Grado II;243.42;0.2
+2023-03;PE cuidados entorno familiar;Balears, Illes;Grado III;341.12;0.23
+2023-03;PE cuidados entorno familiar;Canarias;Grado I;149.3;0.19
+2023-03;PE cuidados entorno familiar;Canarias;Grado II;242.71;0.25
+2023-03;PE cuidados entorno familiar;Canarias;Grado III;344.57;0.22
+2023-03;PE cuidados entorno familiar;Cantabria;Grado I;108.45;0.6
+2023-03;PE cuidados entorno familiar;Cantabria;Grado II;175.9;0.53
+2023-03;PE cuidados entorno familiar;Cantabria;Grado III;240.74;0.52
+2023-03;PE cuidados entorno familiar;Castilla - La Mancha;Grado I;134.77;0.24
+2023-03;PE cuidados entorno familiar;Castilla - La Mancha;Grado II;235.81;0.25
+2023-03;PE cuidados entorno familiar;Castilla - La Mancha;Grado III;326.66;0.26
+2023-03;PE cuidados entorno familiar;Castilla y León;Grado I;92.44;0.69
+2023-03;PE cuidados entorno familiar;Castilla y León;Grado II;160.53;0.71
+2023-03;PE cuidados entorno familiar;Castilla y León;Grado III;220.1;0.7
+2023-03;PE cuidados entorno familiar;Cataluña;Grado I;150.91;0.11
+2023-03;PE cuidados entorno familiar;Cataluña;Grado II;253.34;0.24
+2023-03;PE cuidados entorno familiar;Cataluña;Grado III;349.65;0.29
+2023-03;PE cuidados entorno familiar;Ceuta y Melilla;Grado I;;
+2023-03;PE cuidados entorno familiar;Ceuta y Melilla;Grado II;;
+2023-03;PE cuidados entorno familiar;Ceuta y Melilla;Grado III;;
+2023-03;PE cuidados entorno familiar;Comunitat Valenciana;Grado I;153.21;0.13
+2023-03;PE cuidados entorno familiar;Comunitat Valenciana;Grado II;264.67;0.11
+2023-03;PE cuidados entorno familiar;Comunitat Valenciana;Grado III;378.59;0.11
+2023-03;PE cuidados entorno familiar;Extremadura;Grado I;126.88;0.26
+2023-03;PE cuidados entorno familiar;Extremadura;Grado II;224.95;0.25
+2023-03;PE cuidados entorno familiar;Extremadura;Grado III;316.22;0.28
+2023-03;PE cuidados entorno familiar;Galicia;Grado I;98.84;0.61
+2023-03;PE cuidados entorno familiar;Galicia;Grado II;164.63;0.62
+2023-03;PE cuidados entorno familiar;Galicia;Grado III;208.34;0.62
+2023-03;PE cuidados entorno familiar;Madrid, Comunidad de;Grado I;154.43;0.1
+2023-03;PE cuidados entorno familiar;Madrid, Comunidad de;Grado II;235.82;0.18
+2023-03;PE cuidados entorno familiar;Madrid, Comunidad de;Grado III;327.58;0.23
+2023-03;PE cuidados entorno familiar;Murcia, Región de;Grado I;113.41;0.37
+2023-03;PE cuidados entorno familiar;Murcia, Región de;Grado II;190.73;0.44
+2023-03;PE cuidados entorno familiar;Murcia, Región de;Grado III;267.69;0.44
+2023-03;PE cuidados entorno familiar;Navarra, Comunidad Foral de;Grado I;100.14;0.46
+2023-03;PE cuidados entorno familiar;Navarra, Comunidad Foral de;Grado II;235.86;0.44
+2023-03;PE cuidados entorno familiar;Navarra, Comunidad Foral de;Grado III;280.72;0.45
+2023-03;PE cuidados entorno familiar;País Vasco;Grado I;163.14;0.23
+2023-03;PE cuidados entorno familiar;País Vasco;Grado II;277.14;0.31
+2023-03;PE cuidados entorno familiar;País Vasco;Grado III;362.99;0.37
+2023-03;PE cuidados entorno familiar;Rioja, La;Grado I;172.65;0.35
+2023-03;PE cuidados entorno familiar;Rioja, La;Grado II;175.76;0.41
+2023-03;PE cuidados entorno familiar;Rioja, La;Grado III;244.38;0.43
+2023-03;PE cuidados entorno familiar;Total Nacional;Grado I;139.97;0.28
+2023-03;PE cuidados entorno familiar;Total Nacional;Grado II;241.03;0.29
+2023-03;PE cuidados entorno familiar;Total Nacional;Grado III;336.74;0.31
+2023-03;PEVS atención residencial;Andalucía;Grado I;260.49;0.21
+2023-03;PEVS atención residencial;Andalucía;Grado II;352.31;0.25
+2023-03;PEVS atención residencial;Andalucía;Grado III;583.23;0.2
+2023-03;PEVS atención residencial;Aragón;Grado I;219.59;0.42
+2023-03;PEVS atención residencial;Aragón;Grado II;302.21;0.44
+2023-03;PEVS atención residencial;Aragón;Grado III;475.52;0.39
+2023-03;PEVS atención residencial;Asturias, Principado de;Grado I;295.96;0.48
+2023-03;PEVS atención residencial;Asturias, Principado de;Grado II;371.14;0.51
+2023-03;PEVS atención residencial;Asturias, Principado de;Grado III;454.29;0.46
+2023-03;PEVS atención residencial;Balears, Illes;Grado I;403.49;0
+2023-03;PEVS atención residencial;Balears, Illes;Grado II;345.92;0.36
+2023-03;PEVS atención residencial;Balears, Illes;Grado III;505.01;0.38
+2023-03;PEVS atención residencial;Canarias;Grado I;330.94;0.6
+2023-03;PEVS atención residencial;Canarias;Grado II;329.15;0.38
+2023-03;PEVS atención residencial;Canarias;Grado III;564.66;0.31
+2023-03;PEVS atención residencial;Cantabria;Grado I;540.5;0.46
+2023-03;PEVS atención residencial;Cantabria;Grado II;322.89;0.52
+2023-03;PEVS atención residencial;Cantabria;Grado III;455.84;0.61
+2023-03;PEVS atención residencial;Castilla - La Mancha;Grado I;224.93;0.41
+2023-03;PEVS atención residencial;Castilla - La Mancha;Grado II;372.51;0.49
+2023-03;PEVS atención residencial;Castilla - La Mancha;Grado III;449.35;0.56
+2023-03;PEVS atención residencial;Castilla y León;Grado I;195.63;0.75
+2023-03;PEVS atención residencial;Castilla y León;Grado II;396.1;0.68
+2023-03;PEVS atención residencial;Castilla y León;Grado III;543.55;0.61
+2023-03;PEVS atención residencial;Cataluña;Grado I;656.84;0.41
+2023-03;PEVS atención residencial;Cataluña;Grado II;615.12;0.29
+2023-03;PEVS atención residencial;Cataluña;Grado III;618.02;0.29
+2023-03;PEVS atención residencial;Ceuta y Melilla;Grado I;;
+2023-03;PEVS atención residencial;Ceuta y Melilla;Grado II;;
+2023-03;PEVS atención residencial;Ceuta y Melilla;Grado III;;
+2023-03;PEVS atención residencial;Comunitat Valenciana;Grado I;1419.43;0.37
+2023-03;PEVS atención residencial;Comunitat Valenciana;Grado II;819.28;0.6
+2023-03;PEVS atención residencial;Comunitat Valenciana;Grado III;866.71;0.37
+2023-03;PEVS atención residencial;Extremadura;Grado I;;
+2023-03;PEVS atención residencial;Extremadura;Grado II;338.44;0.36
+2023-03;PEVS atención residencial;Extremadura;Grado III;497.03;0.42
+2023-03;PEVS atención residencial;Galicia;Grado I;202.83;0.46
+2023-03;PEVS atención residencial;Galicia;Grado II;352.52;0.54
+2023-03;PEVS atención residencial;Galicia;Grado III;387.6;0.53
+2023-03;PEVS atención residencial;Madrid, Comunidad de;Grado I;364.52;0.25
+2023-03;PEVS atención residencial;Madrid, Comunidad de;Grado II;379.11;0.16
+2023-03;PEVS atención residencial;Madrid, Comunidad de;Grado III;571.46;0.25
+2023-03;PEVS atención residencial;Murcia, Región de;Grado I;;
+2023-03;PEVS atención residencial;Murcia, Región de;Grado II;417.22;0.13
+2023-03;PEVS atención residencial;Murcia, Región de;Grado III;699;0.14
+2023-03;PEVS atención residencial;Navarra, Comunidad Foral de;Grado I;1048.14;0.56
+2023-03;PEVS atención residencial;Navarra, Comunidad Foral de;Grado II;574.37;0.83
+2023-03;PEVS atención residencial;Navarra, Comunidad Foral de;Grado III;623.29;0.56
+2023-03;PEVS atención residencial;País Vasco;Grado I;334.92;0.41
+2023-03;PEVS atención residencial;País Vasco;Grado II;628.25;0.32
+2023-03;PEVS atención residencial;País Vasco;Grado III;701.9;0.32
+2023-03;PEVS atención residencial;Rioja, La;Grado I;497.58;0.33
+2023-03;PEVS atención residencial;Rioja, La;Grado II;402.32;0.13
+2023-03;PEVS atención residencial;Rioja, La;Grado III;666.8;0.1
+2023-03;PEVS atención residencial;Total Nacional;Grado I;448.19;1.16
+2023-03;PEVS atención residencial;Total Nacional;Grado II;451.77;0.61
+2023-03;PEVS atención residencial;Total Nacional;Grado III;562.65;0.46
+2023-03;PEVS ayuda a domicilio;Andalucía;Grado I;;
+2023-03;PEVS ayuda a domicilio;Andalucía;Grado II;;
+2023-03;PEVS ayuda a domicilio;Andalucía;Grado III;;
+2023-03;PEVS ayuda a domicilio;Aragón;Grado I;124.95;0.68
+2023-03;PEVS ayuda a domicilio;Aragón;Grado II;130;0
+2023-03;PEVS ayuda a domicilio;Aragón;Grado III;290;0
+2023-03;PEVS ayuda a domicilio;Asturias, Principado de;Grado I;138.58;0.24
+2023-03;PEVS ayuda a domicilio;Asturias, Principado de;Grado II;225.28;0.44
+2023-03;PEVS ayuda a domicilio;Asturias, Principado de;Grado III;341.55;0.39
+2023-03;PEVS ayuda a domicilio;Balears, Illes;Grado I;;
+2023-03;PEVS ayuda a domicilio;Balears, Illes;Grado II;;
+2023-03;PEVS ayuda a domicilio;Balears, Illes;Grado III;;
+2023-03;PEVS ayuda a domicilio;Canarias;Grado I;252.36;0.28
+2023-03;PEVS ayuda a domicilio;Canarias;Grado II;359;0.27
+2023-03;PEVS ayuda a domicilio;Canarias;Grado III;586.77;0.27
+2023-03;PEVS ayuda a domicilio;Cantabria;Grado I;;
+2023-03;PEVS ayuda a domicilio;Cantabria;Grado II;;
+2023-03;PEVS ayuda a domicilio;Cantabria;Grado III;;
+2023-03;PEVS ayuda a domicilio;Castilla - La Mancha;Grado I;165.87;0.37
+2023-03;PEVS ayuda a domicilio;Castilla - La Mancha;Grado II;286.38;0.4
+2023-03;PEVS ayuda a domicilio;Castilla - La Mancha;Grado III;404.17;0.53
+2023-03;PEVS ayuda a domicilio;Castilla y León;Grado I;225.64;0.48
+2023-03;PEVS ayuda a domicilio;Castilla y León;Grado II;370.1;0.59
+2023-03;PEVS ayuda a domicilio;Castilla y León;Grado III;540.32;0.5
+2023-03;PEVS ayuda a domicilio;Cataluña;Grado I;221.45;0.14
+2023-03;PEVS ayuda a domicilio;Cataluña;Grado II;291.15;0.18
+2023-03;PEVS ayuda a domicilio;Cataluña;Grado III;503.59;0.18
+2023-03;PEVS ayuda a domicilio;Ceuta y Melilla;Grado I;;
+2023-03;PEVS ayuda a domicilio;Ceuta y Melilla;Grado II;;
+2023-03;PEVS ayuda a domicilio;Ceuta y Melilla;Grado III;;
+2023-03;PEVS ayuda a domicilio;Comunitat Valenciana;Grado I;257.07;0.14
+2023-03;PEVS ayuda a domicilio;Comunitat Valenciana;Grado II;392.56;0.11
+2023-03;PEVS ayuda a domicilio;Comunitat Valenciana;Grado III;695.11;0.14
+2023-03;PEVS ayuda a domicilio;Extremadura;Grado I;190;0.32
+2023-03;PEVS ayuda a domicilio;Extremadura;Grado II;346.32;0.29
+2023-03;PEVS ayuda a domicilio;Extremadura;Grado III;604.6;0.27
+2023-03;PEVS ayuda a domicilio;Galicia;Grado I;185;0.38
+2023-03;PEVS ayuda a domicilio;Galicia;Grado II;239.89;0.41
+2023-03;PEVS ayuda a domicilio;Galicia;Grado III;375.61;0.45
+2023-03;PEVS ayuda a domicilio;Madrid, Comunidad de;Grado I;297.04;0.06
+2023-03;PEVS ayuda a domicilio;Madrid, Comunidad de;Grado II;313.8;0.15
+2023-03;PEVS ayuda a domicilio;Madrid, Comunidad de;Grado III;453.57;0.26
+2023-03;PEVS ayuda a domicilio;Murcia, Región de;Grado I;149.48;0.21
+2023-03;PEVS ayuda a domicilio;Murcia, Región de;Grado II;154;0
+2023-03;PEVS ayuda a domicilio;Murcia, Región de;Grado III;522.25;0.31
+2023-03;PEVS ayuda a domicilio;Navarra, Comunidad Foral de;Grado I;223.84;0.38
+2023-03;PEVS ayuda a domicilio;Navarra, Comunidad Foral de;Grado II;464.46;0.28
+2023-03;PEVS ayuda a domicilio;Navarra, Comunidad Foral de;Grado III;547.62;0.26
+2023-03;PEVS ayuda a domicilio;País Vasco;Grado I;;
+2023-03;PEVS ayuda a domicilio;País Vasco;Grado II;;
+2023-03;PEVS ayuda a domicilio;País Vasco;Grado III;;
+2023-03;PEVS ayuda a domicilio;Rioja, La;Grado I;;
+2023-03;PEVS ayuda a domicilio;Rioja, La;Grado II;;
+2023-03;PEVS ayuda a domicilio;Rioja, La;Grado III;;
+2023-03;PEVS ayuda a domicilio;Total Nacional;Grado I;226.24;0.32
+2023-03;PEVS ayuda a domicilio;Total Nacional;Grado II;353.32;0.35
+2023-03;PEVS ayuda a domicilio;Total Nacional;Grado III;574.26;0.33
+2023-03;PEVS centros de día/noche;Andalucía;Grado I;248.71;0.16
+2023-03;PEVS centros de día/noche;Andalucía;Grado II;324.48;0.32
+2023-03;PEVS centros de día/noche;Andalucía;Grado III;533.3;0.23
+2023-03;PEVS centros de día/noche;Aragón;Grado I;100.37;0.65
+2023-03;PEVS centros de día/noche;Aragón;Grado II;191.86;0.52
+2023-03;PEVS centros de día/noche;Aragón;Grado III;326.17;0.27
+2023-03;PEVS centros de día/noche;Asturias, Principado de;Grado I;173.65;0.35
+2023-03;PEVS centros de día/noche;Asturias, Principado de;Grado II;268.54;0.28
+2023-03;PEVS centros de día/noche;Asturias, Principado de;Grado III;412.26;0.29
+2023-03;PEVS centros de día/noche;Balears, Illes;Grado I;152.08;0.7
+2023-03;PEVS centros de día/noche;Balears, Illes;Grado II;218.21;0.65
+2023-03;PEVS centros de día/noche;Balears, Illes;Grado III;180.24;0.83
+2023-03;PEVS centros de día/noche;Canarias;Grado I;245.44;0.34
+2023-03;PEVS centros de día/noche;Canarias;Grado II;333.67;0.37
+2023-03;PEVS centros de día/noche;Canarias;Grado III;527.48;0.42
+2023-03;PEVS centros de día/noche;Cantabria;Grado I;;
+2023-03;PEVS centros de día/noche;Cantabria;Grado II;;
+2023-03;PEVS centros de día/noche;Cantabria;Grado III;;
+2023-03;PEVS centros de día/noche;Castilla - La Mancha;Grado I;172.5;0.63
+2023-03;PEVS centros de día/noche;Castilla - La Mancha;Grado II;218.44;0.69
+2023-03;PEVS centros de día/noche;Castilla - La Mancha;Grado III;206.85;0.7
+2023-03;PEVS centros de día/noche;Castilla y León;Grado I;225.05;0.6
+2023-03;PEVS centros de día/noche;Castilla y León;Grado II;394.55;0.71
+2023-03;PEVS centros de día/noche;Castilla y León;Grado III;529.29;0.6
+2023-03;PEVS centros de día/noche;Cataluña;Grado I;172.66;0.09
+2023-03;PEVS centros de día/noche;Cataluña;Grado II;390.84;0.16
+2023-03;PEVS centros de día/noche;Cataluña;Grado III;403.5;0.11
+2023-03;PEVS centros de día/noche;Ceuta y Melilla;Grado I;;
+2023-03;PEVS centros de día/noche;Ceuta y Melilla;Grado II;;
+2023-03;PEVS centros de día/noche;Ceuta y Melilla;Grado III;;
+2023-03;PEVS centros de día/noche;Comunitat Valenciana;Grado I;397.98;0.76
+2023-03;PEVS centros de día/noche;Comunitat Valenciana;Grado II;534.58;0.52
+2023-03;PEVS centros de día/noche;Comunitat Valenciana;Grado III;684.08;0.32
+2023-03;PEVS centros de día/noche;Extremadura;Grado I;267.73;0.23
+2023-03;PEVS centros de día/noche;Extremadura;Grado II;337.9;0.33
+2023-03;PEVS centros de día/noche;Extremadura;Grado III;384;0.37
+2023-03;PEVS centros de día/noche;Galicia;Grado I;191.66;0.43
+2023-03;PEVS centros de día/noche;Galicia;Grado II;224.16;0.45
+2023-03;PEVS centros de día/noche;Galicia;Grado III;356.47;0.44
+2023-03;PEVS centros de día/noche;Madrid, Comunidad de;Grado I;294.79;0.09
+2023-03;PEVS centros de día/noche;Madrid, Comunidad de;Grado II;319.26;0.18
+2023-03;PEVS centros de día/noche;Madrid, Comunidad de;Grado III;430.71;0.26
+2023-03;PEVS centros de día/noche;Murcia, Región de;Grado I;298.94;0.02
+2023-03;PEVS centros de día/noche;Murcia, Región de;Grado II;421.05;0.11
+2023-03;PEVS centros de día/noche;Murcia, Región de;Grado III;715.07;0
+2023-03;PEVS centros de día/noche;Navarra, Comunidad Foral de;Grado I;468.05;0.62
+2023-03;PEVS centros de día/noche;Navarra, Comunidad Foral de;Grado II;497.84;0.55
+2023-03;PEVS centros de día/noche;Navarra, Comunidad Foral de;Grado III;500.01;0.58
+2023-03;PEVS centros de día/noche;País Vasco;Grado I;;
+2023-03;PEVS centros de día/noche;País Vasco;Grado II;300;0
+2023-03;PEVS centros de día/noche;País Vasco;Grado III;316.5;0.5
+2023-03;PEVS centros de día/noche;Rioja, La;Grado I;214.62;0.22
+2023-03;PEVS centros de día/noche;Rioja, La;Grado II;300.68;0.28
+2023-03;PEVS centros de día/noche;Rioja, La;Grado III;556.49;0.23
+2023-03;PEVS centros de día/noche;Total Nacional;Grado I;226.35;0.59
+2023-03;PEVS centros de día/noche;Total Nacional;Grado II;345.73;0.59
+2023-03;PEVS centros de día/noche;Total Nacional;Grado III;456.31;0.52
+2023-03;PEVS promoción autonomía (PAPD);Andalucía;Grado I;;
+2023-03;PEVS promoción autonomía (PAPD);Andalucía;Grado II;;
+2023-03;PEVS promoción autonomía (PAPD);Andalucía;Grado III;;
+2023-03;PEVS promoción autonomía (PAPD);Aragón;Grado I;;
+2023-03;PEVS promoción autonomía (PAPD);Aragón;Grado II;;
+2023-03;PEVS promoción autonomía (PAPD);Aragón;Grado III;;
+2023-03;PEVS promoción autonomía (PAPD);Asturias, Principado de;Grado I;299.79;0.57
+2023-03;PEVS promoción autonomía (PAPD);Asturias, Principado de;Grado II;;
+2023-03;PEVS promoción autonomía (PAPD);Asturias, Principado de;Grado III;;
+2023-03;PEVS promoción autonomía (PAPD);Balears, Illes;Grado I;;
+2023-03;PEVS promoción autonomía (PAPD);Balears, Illes;Grado II;;
+2023-03;PEVS promoción autonomía (PAPD);Balears, Illes;Grado III;;
+2023-03;PEVS promoción autonomía (PAPD);Canarias;Grado I;247.65;0.4
+2023-03;PEVS promoción autonomía (PAPD);Canarias;Grado II;347.54;0.33
+2023-03;PEVS promoción autonomía (PAPD);Canarias;Grado III;510.63;0.44
+2023-03;PEVS promoción autonomía (PAPD);Cantabria;Grado I;;
+2023-03;PEVS promoción autonomía (PAPD);Cantabria;Grado II;;
+2023-03;PEVS promoción autonomía (PAPD);Cantabria;Grado III;;
+2023-03;PEVS promoción autonomía (PAPD);Castilla - La Mancha;Grado I;138.02;0.57
+2023-03;PEVS promoción autonomía (PAPD);Castilla - La Mancha;Grado II;173.52;0.6
+2023-03;PEVS promoción autonomía (PAPD);Castilla - La Mancha;Grado III;246.11;0.78
+2023-03;PEVS promoción autonomía (PAPD);Castilla y León;Grado I;103.34;1.16
+2023-03;PEVS promoción autonomía (PAPD);Castilla y León;Grado II;143.74;1.21
+2023-03;PEVS promoción autonomía (PAPD);Castilla y León;Grado III;204.59;1.04
+2023-03;PEVS promoción autonomía (PAPD);Cataluña;Grado I;;
+2023-03;PEVS promoción autonomía (PAPD);Cataluña;Grado II;;
+2023-03;PEVS promoción autonomía (PAPD);Cataluña;Grado III;;
+2023-03;PEVS promoción autonomía (PAPD);Ceuta y Melilla;Grado I;;
+2023-03;PEVS promoción autonomía (PAPD);Ceuta y Melilla;Grado II;;
+2023-03;PEVS promoción autonomía (PAPD);Ceuta y Melilla;Grado III;;
+2023-03;PEVS promoción autonomía (PAPD);Comunitat Valenciana;Grado I;247.08;0.33
+2023-03;PEVS promoción autonomía (PAPD);Comunitat Valenciana;Grado II;335.28;0.35
+2023-03;PEVS promoción autonomía (PAPD);Comunitat Valenciana;Grado III;440.06;0.47
+2023-03;PEVS promoción autonomía (PAPD);Extremadura;Grado I;274.43;0.22
+2023-03;PEVS promoción autonomía (PAPD);Extremadura;Grado II;345.36;0.33
+2023-03;PEVS promoción autonomía (PAPD);Extremadura;Grado III;377.74;0.5
+2023-03;PEVS promoción autonomía (PAPD);Galicia;Grado I;227.76;0.37
+2023-03;PEVS promoción autonomía (PAPD);Galicia;Grado II;336.99;0.37
+2023-03;PEVS promoción autonomía (PAPD);Galicia;Grado III;544.64;0.41
+2023-03;PEVS promoción autonomía (PAPD);Madrid, Comunidad de;Grado I;290.98;0.12
+2023-03;PEVS promoción autonomía (PAPD);Madrid, Comunidad de;Grado II;310.84;0.22
+2023-03;PEVS promoción autonomía (PAPD);Madrid, Comunidad de;Grado III;422.49;0.35
+2023-03;PEVS promoción autonomía (PAPD);Murcia, Región de;Grado I;296.55;0.11
+2023-03;PEVS promoción autonomía (PAPD);Murcia, Región de;Grado II;422.32;0.06
+2023-03;PEVS promoción autonomía (PAPD);Murcia, Región de;Grado III;696.53;0.14
+2023-03;PEVS promoción autonomía (PAPD);Navarra, Comunidad Foral de;Grado I;291.04;0.14
+2023-03;PEVS promoción autonomía (PAPD);Navarra, Comunidad Foral de;Grado II;;
+2023-03;PEVS promoción autonomía (PAPD);Navarra, Comunidad Foral de;Grado III;;
+2023-03;PEVS promoción autonomía (PAPD);País Vasco;Grado I;;
+2023-03;PEVS promoción autonomía (PAPD);País Vasco;Grado II;;
+2023-03;PEVS promoción autonomía (PAPD);País Vasco;Grado III;;
+2023-03;PEVS promoción autonomía (PAPD);Rioja, La;Grado I;;
+2023-03;PEVS promoción autonomía (PAPD);Rioja, La;Grado II;;
+2023-03;PEVS promoción autonomía (PAPD);Rioja, La;Grado III;;
+2023-03;PEVS promoción autonomía (PAPD);Total Nacional;Grado I;229.35;0.51
+2023-03;PEVS promoción autonomía (PAPD);Total Nacional;Grado II;248.33;0.64
+2023-03;PEVS promoción autonomía (PAPD);Total Nacional;Grado III;329.13;0.72
+2023-03;PEVS teleasistencia;Andalucía;Grado I;;
+2023-03;PEVS teleasistencia;Andalucía;Grado II;;
+2023-03;PEVS teleasistencia;Andalucía;Grado III;;
+2023-03;PEVS teleasistencia;Aragón;Grado I;;
+2023-03;PEVS teleasistencia;Aragón;Grado II;;
+2023-03;PEVS teleasistencia;Aragón;Grado III;;
+2023-03;PEVS teleasistencia;Asturias, Principado de;Grado I;15.34;0.04
+2023-03;PEVS teleasistencia;Asturias, Principado de;Grado II;15.04;0.12
+2023-03;PEVS teleasistencia;Asturias, Principado de;Grado III;15.42;0
+2023-03;PEVS teleasistencia;Balears, Illes;Grado I;;
+2023-03;PEVS teleasistencia;Balears, Illes;Grado II;;
+2023-03;PEVS teleasistencia;Balears, Illes;Grado III;;
+2023-03;PEVS teleasistencia;Canarias;Grado I;;
+2023-03;PEVS teleasistencia;Canarias;Grado II;;
+2023-03;PEVS teleasistencia;Canarias;Grado III;;
+2023-03;PEVS teleasistencia;Cantabria;Grado I;;
+2023-03;PEVS teleasistencia;Cantabria;Grado II;;
+2023-03;PEVS teleasistencia;Cantabria;Grado III;;
+2023-03;PEVS teleasistencia;Castilla - La Mancha;Grado I;;
+2023-03;PEVS teleasistencia;Castilla - La Mancha;Grado II;;
+2023-03;PEVS teleasistencia;Castilla - La Mancha;Grado III;;
+2023-03;PEVS teleasistencia;Castilla y León;Grado I;;
+2023-03;PEVS teleasistencia;Castilla y León;Grado II;;
+2023-03;PEVS teleasistencia;Castilla y León;Grado III;;
+2023-03;PEVS teleasistencia;Cataluña;Grado I;;
+2023-03;PEVS teleasistencia;Cataluña;Grado II;;
+2023-03;PEVS teleasistencia;Cataluña;Grado III;;
+2023-03;PEVS teleasistencia;Ceuta y Melilla;Grado I;;
+2023-03;PEVS teleasistencia;Ceuta y Melilla;Grado II;;
+2023-03;PEVS teleasistencia;Ceuta y Melilla;Grado III;;
+2023-03;PEVS teleasistencia;Comunitat Valenciana;Grado I;;
+2023-03;PEVS teleasistencia;Comunitat Valenciana;Grado II;;
+2023-03;PEVS teleasistencia;Comunitat Valenciana;Grado III;;
+2023-03;PEVS teleasistencia;Extremadura;Grado I;;
+2023-03;PEVS teleasistencia;Extremadura;Grado II;;
+2023-03;PEVS teleasistencia;Extremadura;Grado III;;
+2023-03;PEVS teleasistencia;Galicia;Grado I;;
+2023-03;PEVS teleasistencia;Galicia;Grado II;;
+2023-03;PEVS teleasistencia;Galicia;Grado III;;
+2023-03;PEVS teleasistencia;Madrid, Comunidad de;Grado I;;
+2023-03;PEVS teleasistencia;Madrid, Comunidad de;Grado II;;
+2023-03;PEVS teleasistencia;Madrid, Comunidad de;Grado III;;
+2023-03;PEVS teleasistencia;Murcia, Región de;Grado I;;
+2023-03;PEVS teleasistencia;Murcia, Región de;Grado II;;
+2023-03;PEVS teleasistencia;Murcia, Región de;Grado III;;
+2023-03;PEVS teleasistencia;Navarra, Comunidad Foral de;Grado I;;
+2023-03;PEVS teleasistencia;Navarra, Comunidad Foral de;Grado II;;
+2023-03;PEVS teleasistencia;Navarra, Comunidad Foral de;Grado III;;
+2023-03;PEVS teleasistencia;País Vasco;Grado I;;
+2023-03;PEVS teleasistencia;País Vasco;Grado II;;
+2023-03;PEVS teleasistencia;País Vasco;Grado III;;
+2023-03;PEVS teleasistencia;Rioja, La;Grado I;16.85;0.06
+2023-03;PEVS teleasistencia;Rioja, La;Grado II;17;0
+2023-03;PEVS teleasistencia;Rioja, La;Grado III;17;0
+2023-03;PEVS teleasistencia;Total Nacional;Grado I;15.8;0.06
+2023-03;PEVS teleasistencia;Total Nacional;Grado II;16.21;0.09
+2023-03;PEVS teleasistencia;Total Nacional;Grado III;16.3;0.05
 2023-04;PE asistencia personal;Andalucía;Grado I;;
 2023-04;PE asistencia personal;Andalucía;Grado II;124.33;0.32
 2023-04;PE asistencia personal;Andalucía;Grado III;691.11;0.23

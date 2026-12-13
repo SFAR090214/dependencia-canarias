@@ -1639,6 +1639,826 @@ mes;indicador;categoria;ambito;valor
 2023-02;tiempo;Solicitud → resolución de grado;País Vasco;87.33
 2023-02;tiempo;Solicitud → resolución de grado;Rioja, La;52.28
 2023-02;tiempo;Solicitud → resolución de grado;Total Nacional;206.4
+2023-03;cuid_edad;90 años o más;Andalucía;0.1897
+2023-03;cuid_edad;90 años o más;Aragón;0.8296
+2023-03;cuid_edad;90 años o más;Asturias, Principado de;0.8692
+2023-03;cuid_edad;90 años o más;Balears, Illes;0.4344
+2023-03;cuid_edad;90 años o más;Canarias;0.6181
+2023-03;cuid_edad;90 años o más;Cantabria;1.0635
+2023-03;cuid_edad;90 años o más;Castilla - La Mancha;1.0812
+2023-03;cuid_edad;90 años o más;Castilla y León;0.3301
+2023-03;cuid_edad;90 años o más;Cataluña;1.865
+2023-03;cuid_edad;90 años o más;Ceuta y Melilla;0.2987
+2023-03;cuid_edad;90 años o más;Comunitat Valenciana;0.4208
+2023-03;cuid_edad;90 años o más;Extremadura;0.1714
+2023-03;cuid_edad;90 años o más;Galicia;0.2851
+2023-03;cuid_edad;90 años o más;Madrid, Comunidad de;0.4029
+2023-03;cuid_edad;90 años o más;Murcia, Región de;0.5977
+2023-03;cuid_edad;90 años o más;Navarra, Comunidad Foral de;0.9561
+2023-03;cuid_edad;90 años o más;País Vasco;2.0964
+2023-03;cuid_edad;90 años o más;Rioja, La;2.4642
+2023-03;cuid_edad;90 años o más;Total Nacional;0.857
+2023-03;cuid_edad;De 16 a 49 años;Andalucía;37.9878
+2023-03;cuid_edad;De 16 a 49 años;Aragón;21.0939
+2023-03;cuid_edad;De 16 a 49 años;Asturias, Principado de;25.4278
+2023-03;cuid_edad;De 16 a 49 años;Balears, Illes;24.9714
+2023-03;cuid_edad;De 16 a 49 años;Canarias;36.8313
+2023-03;cuid_edad;De 16 a 49 años;Cantabria;23.299
+2023-03;cuid_edad;De 16 a 49 años;Castilla - La Mancha;31.8287
+2023-03;cuid_edad;De 16 a 49 años;Castilla y León;25.2686
+2023-03;cuid_edad;De 16 a 49 años;Cataluña;22.593
+2023-03;cuid_edad;De 16 a 49 años;Ceuta y Melilla;62.9032
+2023-03;cuid_edad;De 16 a 49 años;Comunitat Valenciana;25.3559
+2023-03;cuid_edad;De 16 a 49 años;Extremadura;36.5337
+2023-03;cuid_edad;De 16 a 49 años;Galicia;39.3193
+2023-03;cuid_edad;De 16 a 49 años;Madrid, Comunidad de;37.0475
+2023-03;cuid_edad;De 16 a 49 años;Murcia, Región de;34.3154
+2023-03;cuid_edad;De 16 a 49 años;Navarra, Comunidad Foral de;20.1282
+2023-03;cuid_edad;De 16 a 49 años;País Vasco;20.6766
+2023-03;cuid_edad;De 16 a 49 años;Rioja, La;21.7011
+2023-03;cuid_edad;De 16 a 49 años;Total Nacional;28.4585
+2023-03;cuid_edad;De 50 a 66 años;Andalucía;45.5125
+2023-03;cuid_edad;De 50 a 66 años;Aragón;55.9994
+2023-03;cuid_edad;De 50 a 66 años;Asturias, Principado de;44.8165
+2023-03;cuid_edad;De 50 a 66 años;Balears, Illes;52.0097
+2023-03;cuid_edad;De 50 a 66 años;Canarias;44.7996
+2023-03;cuid_edad;De 50 a 66 años;Cantabria;48.1606
+2023-03;cuid_edad;De 50 a 66 años;Castilla - La Mancha;46.5761
+2023-03;cuid_edad;De 50 a 66 años;Castilla y León;52.5634
+2023-03;cuid_edad;De 50 a 66 años;Cataluña;41.6066
+2023-03;cuid_edad;De 50 a 66 años;Ceuta y Melilla;30.227
+2023-03;cuid_edad;De 50 a 66 años;Comunitat Valenciana;54.3162
+2023-03;cuid_edad;De 50 a 66 años;Extremadura;45.8853
+2023-03;cuid_edad;De 50 a 66 años;Galicia;44.9372
+2023-03;cuid_edad;De 50 a 66 años;Madrid, Comunidad de;41.5429
+2023-03;cuid_edad;De 50 a 66 años;Murcia, Región de;43.916
+2023-03;cuid_edad;De 50 a 66 años;Navarra, Comunidad Foral de;54.7803
+2023-03;cuid_edad;De 50 a 66 años;País Vasco;42.5662
+2023-03;cuid_edad;De 50 a 66 años;Rioja, La;35.7711
+2023-03;cuid_edad;De 50 a 66 años;Total Nacional;46.8773
+2023-03;cuid_edad;De 67 a 79 años;Andalucía;13.9494
+2023-03;cuid_edad;De 67 a 79 años;Aragón;16.152
+2023-03;cuid_edad;De 67 a 79 años;Asturias, Principado de;21.7586
+2023-03;cuid_edad;De 67 a 79 años;Balears, Illes;17.8251
+2023-03;cuid_edad;De 67 a 79 años;Canarias;13.6771
+2023-03;cuid_edad;De 67 a 79 años;Cantabria;20.6403
+2023-03;cuid_edad;De 67 a 79 años;Castilla - La Mancha;15.5982
+2023-03;cuid_edad;De 67 a 79 años;Castilla y León;17.7272
+2023-03;cuid_edad;De 67 a 79 años;Cataluña;23.0025
+2023-03;cuid_edad;De 67 a 79 años;Ceuta y Melilla;5.7348
+2023-03;cuid_edad;De 67 a 79 años;Comunitat Valenciana;15.8611
+2023-03;cuid_edad;De 67 a 79 años;Extremadura;15.1964
+2023-03;cuid_edad;De 67 a 79 años;Galicia;13.1408
+2023-03;cuid_edad;De 67 a 79 años;Madrid, Comunidad de;16.7274
+2023-03;cuid_edad;De 67 a 79 años;Murcia, Región de;15.1437
+2023-03;cuid_edad;De 67 a 79 años;Navarra, Comunidad Foral de;16.7413
+2023-03;cuid_edad;De 67 a 79 años;País Vasco;22.1338
+2023-03;cuid_edad;De 67 a 79 años;Rioja, La;24.6423
+2023-03;cuid_edad;De 67 a 79 años;Total Nacional;17.7184
+2023-03;cuid_edad;De 80 a 89 años;Andalucía;2.3606
+2023-03;cuid_edad;De 80 a 89 años;Aragón;5.9251
+2023-03;cuid_edad;De 80 a 89 años;Asturias, Principado de;7.1278
+2023-03;cuid_edad;De 80 a 89 años;Balears, Illes;4.7594
+2023-03;cuid_edad;De 80 a 89 años;Canarias;4.0739
+2023-03;cuid_edad;De 80 a 89 años;Cantabria;6.8367
+2023-03;cuid_edad;De 80 a 89 años;Castilla - La Mancha;4.9158
+2023-03;cuid_edad;De 80 a 89 años;Castilla y León;4.1106
+2023-03;cuid_edad;De 80 a 89 años;Cataluña;10.9328
+2023-03;cuid_edad;De 80 a 89 años;Ceuta y Melilla;0.8363
+2023-03;cuid_edad;De 80 a 89 años;Comunitat Valenciana;4.046
+2023-03;cuid_edad;De 80 a 89 años;Extremadura;2.2132
+2023-03;cuid_edad;De 80 a 89 años;Galicia;2.3175
+2023-03;cuid_edad;De 80 a 89 años;Madrid, Comunidad de;4.2792
+2023-03;cuid_edad;De 80 a 89 años;Murcia, Región de;6.0272
+2023-03;cuid_edad;De 80 a 89 años;Navarra, Comunidad Foral de;7.3942
+2023-03;cuid_edad;De 80 a 89 años;País Vasco;12.527
+2023-03;cuid_edad;De 80 a 89 años;Rioja, La;15.4213
+2023-03;cuid_edad;De 80 a 89 años;Total Nacional;6.0887
+2023-03;cuid_parent;Compañero/a;Andalucía;0.3219
+2023-03;cuid_parent;Compañero/a;Aragón;0.1667
+2023-03;cuid_parent;Compañero/a;Asturias, Principado de;0.2025
+2023-03;cuid_parent;Compañero/a;Balears, Illes;0.8394
+2023-03;cuid_parent;Compañero/a;Canarias;0.3261
+2023-03;cuid_parent;Compañero/a;Cantabria;0.5751
+2023-03;cuid_parent;Compañero/a;Castilla - La Mancha;0.2124
+2023-03;cuid_parent;Compañero/a;Castilla y León;0.903
+2023-03;cuid_parent;Compañero/a;Cataluña;0.0
+2023-03;cuid_parent;Compañero/a;Ceuta y Melilla;0.0598
+2023-03;cuid_parent;Compañero/a;Comunitat Valenciana;0.0
+2023-03;cuid_parent;Compañero/a;Extremadura;0.2183
+2023-03;cuid_parent;Compañero/a;Galicia;0.0
+2023-03;cuid_parent;Compañero/a;Madrid, Comunidad de;0.0023
+2023-03;cuid_parent;Compañero/a;Murcia, Región de;0.0126
+2023-03;cuid_parent;Compañero/a;Navarra, Comunidad Foral de;0.1434
+2023-03;cuid_parent;Compañero/a;País Vasco;19.1971
+2023-03;cuid_parent;Compañero/a;Rioja, La;0.0794
+2023-03;cuid_parent;Compañero/a;Total Nacional;1.3856
+2023-03;cuid_parent;Cónyuge;Andalucía;17.3256
+2023-03;cuid_parent;Cónyuge;Aragón;16.1035
+2023-03;cuid_parent;Cónyuge;Asturias, Principado de;23.3821
+2023-03;cuid_parent;Cónyuge;Balears, Illes;16.3543
+2023-03;cuid_parent;Cónyuge;Canarias;13.2446
+2023-03;cuid_parent;Cónyuge;Cantabria;24.3381
+2023-03;cuid_parent;Cónyuge;Castilla - La Mancha;13.6712
+2023-03;cuid_parent;Cónyuge;Castilla y León;19.1928
+2023-03;cuid_parent;Cónyuge;Cataluña;31.9015
+2023-03;cuid_parent;Cónyuge;Ceuta y Melilla;4.6623
+2023-03;cuid_parent;Cónyuge;Comunitat Valenciana;13.0604
+2023-03;cuid_parent;Cónyuge;Extremadura;20.63
+2023-03;cuid_parent;Cónyuge;Galicia;11.0441
+2023-03;cuid_parent;Cónyuge;Madrid, Comunidad de;25.1582
+2023-03;cuid_parent;Cónyuge;Murcia, Región de;20.6666
+2023-03;cuid_parent;Cónyuge;Navarra, Comunidad Foral de;15.3484
+2023-03;cuid_parent;Cónyuge;País Vasco;12.7413
+2023-03;cuid_parent;Cónyuge;Rioja, La;34.3924
+2023-03;cuid_parent;Cónyuge;Total Nacional;19.8609
+2023-03;cuid_parent;Hermano/a;Andalucía;5.572
+2023-03;cuid_parent;Hermano/a;Aragón;2.5559
+2023-03;cuid_parent;Hermano/a;Asturias, Principado de;4.8421
+2023-03;cuid_parent;Hermano/a;Balears, Illes;5.3226
+2023-03;cuid_parent;Hermano/a;Canarias;6.3894
+2023-03;cuid_parent;Hermano/a;Cantabria;5.0239
+2023-03;cuid_parent;Hermano/a;Castilla - La Mancha;6.2367
+2023-03;cuid_parent;Hermano/a;Castilla y León;5.3339
+2023-03;cuid_parent;Hermano/a;Cataluña;4.1738
+2023-03;cuid_parent;Hermano/a;Ceuta y Melilla;4.8416
+2023-03;cuid_parent;Hermano/a;Comunitat Valenciana;4.2708
+2023-03;cuid_parent;Hermano/a;Extremadura;5.8943
+2023-03;cuid_parent;Hermano/a;Galicia;5.8573
+2023-03;cuid_parent;Hermano/a;Madrid, Comunidad de;2.4877
+2023-03;cuid_parent;Hermano/a;Murcia, Región de;4.7763
+2023-03;cuid_parent;Hermano/a;Navarra, Comunidad Foral de;5.8811
+2023-03;cuid_parent;Hermano/a;País Vasco;4.5253
+2023-03;cuid_parent;Hermano/a;Rioja, La;7.0691
+2023-03;cuid_parent;Hermano/a;Total Nacional;4.6109
+2023-03;cuid_parent;Hijo/a;Andalucía;23.6064
+2023-03;cuid_parent;Hijo/a;Aragón;15.8105
+2023-03;cuid_parent;Hijo/a;Asturias, Principado de;36.8867
+2023-03;cuid_parent;Hijo/a;Balears, Illes;49.3251
+2023-03;cuid_parent;Hijo/a;Canarias;31.0616
+2023-03;cuid_parent;Hijo/a;Cantabria;42.589
+2023-03;cuid_parent;Hijo/a;Castilla - La Mancha;31.7678
+2023-03;cuid_parent;Hijo/a;Castilla y León;45.4575
+2023-03;cuid_parent;Hijo/a;Cataluña;33.649
+2023-03;cuid_parent;Hijo/a;Ceuta y Melilla;7.89
+2023-03;cuid_parent;Hijo/a;Comunitat Valenciana;45.9012
+2023-03;cuid_parent;Hijo/a;Extremadura;27.4443
+2023-03;cuid_parent;Hijo/a;Galicia;28.2258
+2023-03;cuid_parent;Hijo/a;Madrid, Comunidad de;25.2189
+2023-03;cuid_parent;Hijo/a;Murcia, Región de;38.0381
+2023-03;cuid_parent;Hijo/a;Navarra, Comunidad Foral de;46.7418
+2023-03;cuid_parent;Hijo/a;País Vasco;33.5481
+2023-03;cuid_parent;Hijo/a;Rioja, La;25.2581
+2023-03;cuid_parent;Hijo/a;Total Nacional;34.5584
+2023-03;cuid_parent;Madre;Andalucía;41.6356
+2023-03;cuid_parent;Madre;Aragón;7.7992
+2023-03;cuid_parent;Madre;Asturias, Principado de;22.8482
+2023-03;cuid_parent;Madre;Balears, Illes;14.9044
+2023-03;cuid_parent;Madre;Canarias;38.7022
+2023-03;cuid_parent;Madre;Cantabria;15.8312
+2023-03;cuid_parent;Madre;Castilla - La Mancha;36.4291
+2023-03;cuid_parent;Madre;Castilla y León;18.6232
+2023-03;cuid_parent;Madre;Cataluña;20.0078
+2023-03;cuid_parent;Madre;Ceuta y Melilla;68.4997
+2023-03;cuid_parent;Madre;Comunitat Valenciana;11.0831
+2023-03;cuid_parent;Madre;Extremadura;35.4592
+2023-03;cuid_parent;Madre;Galicia;36.9964
+2023-03;cuid_parent;Madre;Madrid, Comunidad de;37.2228
+2023-03;cuid_parent;Madre;Murcia, Región de;23.8648
+2023-03;cuid_parent;Madre;Navarra, Comunidad Foral de;13.2172
+2023-03;cuid_parent;Madre;País Vasco;20.7132
+2023-03;cuid_parent;Madre;Rioja, La;26.2907
+2023-03;cuid_parent;Madre;Total Nacional;24.043
+2023-03;cuid_parent;Nieto/a;Andalucía;0.8055
+2023-03;cuid_parent;Nieto/a;Aragón;0.2324
+2023-03;cuid_parent;Nieto/a;Asturias, Principado de;1.8135
+2023-03;cuid_parent;Nieto/a;Balears, Illes;1.24
+2023-03;cuid_parent;Nieto/a;Canarias;1.1314
+2023-03;cuid_parent;Nieto/a;Cantabria;2.4197
+2023-03;cuid_parent;Nieto/a;Castilla - La Mancha;0.5605
+2023-03;cuid_parent;Nieto/a;Castilla y León;0.9645
+2023-03;cuid_parent;Nieto/a;Cataluña;2.4555
+2023-03;cuid_parent;Nieto/a;Ceuta y Melilla;0.6575
+2023-03;cuid_parent;Nieto/a;Comunitat Valenciana;2.6059
+2023-03;cuid_parent;Nieto/a;Extremadura;1.0603
+2023-03;cuid_parent;Nieto/a;Galicia;1.4323
+2023-03;cuid_parent;Nieto/a;Madrid, Comunidad de;0.9478
+2023-03;cuid_parent;Nieto/a;Murcia, Región de;3.6443
+2023-03;cuid_parent;Nieto/a;Navarra, Comunidad Foral de;1.0861
+2023-03;cuid_parent;Nieto/a;País Vasco;1.7658
+2023-03;cuid_parent;Nieto/a;Rioja, La;0.556
+2023-03;cuid_parent;Nieto/a;Total Nacional;1.741
+2023-03;cuid_parent;Otros;Andalucía;5.8494
+2023-03;cuid_parent;Otros;Aragón;55.4882
+2023-03;cuid_parent;Otros;Asturias, Principado de;4.3174
+2023-03;cuid_parent;Otros;Balears, Illes;7.5404
+2023-03;cuid_parent;Otros;Canarias;4.173
+2023-03;cuid_parent;Otros;Cantabria;5.3602
+2023-03;cuid_parent;Otros;Castilla - La Mancha;4.4902
+2023-03;cuid_parent;Otros;Castilla y León;5.4018
+2023-03;cuid_parent;Otros;Cataluña;2.7781
+2023-03;cuid_parent;Otros;Ceuta y Melilla;2.6898
+2023-03;cuid_parent;Otros;Comunitat Valenciana;18.0164
+2023-03;cuid_parent;Otros;Extremadura;3.5709
+2023-03;cuid_parent;Otros;Galicia;8.3562
+2023-03;cuid_parent;Otros;Madrid, Comunidad de;2.535
+2023-03;cuid_parent;Otros;Murcia, Región de;3.7369
+2023-03;cuid_parent;Otros;Navarra, Comunidad Foral de;13.2172
+2023-03;cuid_parent;Otros;País Vasco;2.4046
+2023-03;cuid_parent;Otros;Rioja, La;3.0977
+2023-03;cuid_parent;Otros;Total Nacional;8.7019
+2023-03;cuid_parent;Padre;Andalucía;3.8784
+2023-03;cuid_parent;Padre;Aragón;1.1163
+2023-03;cuid_parent;Padre;Asturias, Principado de;2.7985
+2023-03;cuid_parent;Padre;Balears, Illes;2.4753
+2023-03;cuid_parent;Padre;Canarias;3.8735
+2023-03;cuid_parent;Padre;Cantabria;1.5299
+2023-03;cuid_parent;Padre;Castilla - La Mancha;4.9858
+2023-03;cuid_parent;Padre;Castilla y León;2.1653
+2023-03;cuid_parent;Padre;Cataluña;3.4368
+2023-03;cuid_parent;Padre;Ceuta y Melilla;9.9821
+2023-03;cuid_parent;Padre;Comunitat Valenciana;1.8791
+2023-03;cuid_parent;Padre;Extremadura;4.1166
+2023-03;cuid_parent;Padre;Galicia;4.2421
+2023-03;cuid_parent;Padre;Madrid, Comunidad de;5.7858
+2023-03;cuid_parent;Padre;Murcia, Región de;2.8363
+2023-03;cuid_parent;Padre;Navarra, Comunidad Foral de;2.3463
+2023-03;cuid_parent;Padre;País Vasco;3.9036
+2023-03;cuid_parent;Padre;Rioja, La;2.6211
+2023-03;cuid_parent;Padre;Total Nacional;3.2638
+2023-03;cuid_parent;Yerno/Nuera;Andalucía;1.0052
+2023-03;cuid_parent;Yerno/Nuera;Aragón;0.7274
+2023-03;cuid_parent;Yerno/Nuera;Asturias, Principado de;2.909
+2023-03;cuid_parent;Yerno/Nuera;Balears, Illes;1.9984
+2023-03;cuid_parent;Yerno/Nuera;Canarias;1.0982
+2023-03;cuid_parent;Yerno/Nuera;Cantabria;2.3329
+2023-03;cuid_parent;Yerno/Nuera;Castilla - La Mancha;1.6462
+2023-03;cuid_parent;Yerno/Nuera;Castilla y León;1.9581
+2023-03;cuid_parent;Yerno/Nuera;Cataluña;1.5976
+2023-03;cuid_parent;Yerno/Nuera;Ceuta y Melilla;0.7173
+2023-03;cuid_parent;Yerno/Nuera;Comunitat Valenciana;3.183
+2023-03;cuid_parent;Yerno/Nuera;Extremadura;1.6061
+2023-03;cuid_parent;Yerno/Nuera;Galicia;3.8459
+2023-03;cuid_parent;Yerno/Nuera;Madrid, Comunidad de;0.6416
+2023-03;cuid_parent;Yerno/Nuera;Murcia, Región de;2.4239
+2023-03;cuid_parent;Yerno/Nuera;Navarra, Comunidad Foral de;2.0184
+2023-03;cuid_parent;Yerno/Nuera;País Vasco;1.2009
+2023-03;cuid_parent;Yerno/Nuera;Rioja, La;0.6354
+2023-03;cuid_parent;Yerno/Nuera;Total Nacional;1.8344
+2023-03;efectiva;;Andalucía;99.7762
+2023-03;efectiva;;Aragón;98.4677
+2023-03;efectiva;;Asturias, Principado de;97.2844
+2023-03;efectiva;;Balears, Illes;100.0
+2023-03;efectiva;;Canarias;81.9646
+2023-03;efectiva;;Cantabria;100.0
+2023-03;efectiva;;Castilla - La Mancha;96.4306
+2023-03;efectiva;;Castilla y León;93.979
+2023-03;efectiva;;Cataluña;100.0
+2023-03;efectiva;;Ceuta y Melilla;96.5163
+2023-03;efectiva;;Comunitat Valenciana;98.224
+2023-03;efectiva;;Extremadura;99.2403
+2023-03;efectiva;;Galicia;96.4895
+2023-03;efectiva;;Madrid, Comunidad de;100.0
+2023-03;efectiva;;Murcia, Región de;99.3177
+2023-03;efectiva;;Navarra, Comunidad Foral de;100.0
+2023-03;efectiva;;País Vasco;100.0
+2023-03;efectiva;;Rioja, La;100.0
+2023-03;efectiva;;Total Nacional;98.2306
+2023-03;grado_dist;Con derecho a prestación;Andalucía;82.0122
+2023-03;grado_dist;Con derecho a prestación;Aragón;83.5979
+2023-03;grado_dist;Con derecho a prestación;Asturias, Principado de;79.0263
+2023-03;grado_dist;Con derecho a prestación;Balears, Illes;81.9383
+2023-03;grado_dist;Con derecho a prestación;Canarias;87.9602
+2023-03;grado_dist;Con derecho a prestación;Cantabria;82.2631
+2023-03;grado_dist;Con derecho a prestación;Castilla - La Mancha;81.1429
+2023-03;grado_dist;Con derecho a prestación;Castilla y León;82.5199
+2023-03;grado_dist;Con derecho a prestación;Cataluña;78.0693
+2023-03;grado_dist;Con derecho a prestación;Ceuta y Melilla;73.6919
+2023-03;grado_dist;Con derecho a prestación;Comunitat Valenciana;85.4934
+2023-03;grado_dist;Con derecho a prestación;Extremadura;72.2853
+2023-03;grado_dist;Con derecho a prestación;Galicia;90.7139
+2023-03;grado_dist;Con derecho a prestación;Madrid, Comunidad de;77.2488
+2023-03;grado_dist;Con derecho a prestación;Murcia, Región de;88.2849
+2023-03;grado_dist;Con derecho a prestación;Navarra, Comunidad Foral de;75.494
+2023-03;grado_dist;Con derecho a prestación;País Vasco;72.727
+2023-03;grado_dist;Con derecho a prestación;Rioja, La;73.5112
+2023-03;grado_dist;Con derecho a prestación;Total Nacional;80.7393
+2023-03;grado_dist;Grado I;Andalucía;22.9955
+2023-03;grado_dist;Grado I;Aragón;27.0265
+2023-03;grado_dist;Grado I;Asturias, Principado de;33.1828
+2023-03;grado_dist;Grado I;Balears, Illes;33.2066
+2023-03;grado_dist;Grado I;Canarias;28.0284
+2023-03;grado_dist;Grado I;Cantabria;20.451
+2023-03;grado_dist;Grado I;Castilla - La Mancha;29.6607
+2023-03;grado_dist;Grado I;Castilla y León;31.6917
+2023-03;grado_dist;Grado I;Cataluña;34.0747
+2023-03;grado_dist;Grado I;Ceuta y Melilla;21.3467
+2023-03;grado_dist;Grado I;Comunitat Valenciana;28.257
+2023-03;grado_dist;Grado I;Extremadura;25.2299
+2023-03;grado_dist;Grado I;Galicia;28.1038
+2023-03;grado_dist;Grado I;Madrid, Comunidad de;22.8447
+2023-03;grado_dist;Grado I;Murcia, Región de;25.5031
+2023-03;grado_dist;Grado I;Navarra, Comunidad Foral de;31.1992
+2023-03;grado_dist;Grado I;País Vasco;31.8263
+2023-03;grado_dist;Grado I;Rioja, La;25.6669
+2023-03;grado_dist;Grado I;Total Nacional;28.0086
+2023-03;grado_dist;Grado II;Andalucía;36.8361
+2023-03;grado_dist;Grado II;Aragón;30.6405
+2023-03;grado_dist;Grado II;Asturias, Principado de;26.6614
+2023-03;grado_dist;Grado II;Balears, Illes;27.6021
+2023-03;grado_dist;Grado II;Canarias;30.2958
+2023-03;grado_dist;Grado II;Cantabria;35.231
+2023-03;grado_dist;Grado II;Castilla - La Mancha;26.583
+2023-03;grado_dist;Grado II;Castilla y León;27.2341
+2023-03;grado_dist;Grado II;Cataluña;28.8129
+2023-03;grado_dist;Grado II;Ceuta y Melilla;27.3921
+2023-03;grado_dist;Grado II;Comunitat Valenciana;32.1102
+2023-03;grado_dist;Grado II;Extremadura;23.8633
+2023-03;grado_dist;Grado II;Galicia;31.208
+2023-03;grado_dist;Grado II;Madrid, Comunidad de;28.6757
+2023-03;grado_dist;Grado II;Murcia, Región de;34.602
+2023-03;grado_dist;Grado II;Navarra, Comunidad Foral de;27.9277
+2023-03;grado_dist;Grado II;País Vasco;23.4649
+2023-03;grado_dist;Grado II;Rioja, La;29.5814
+2023-03;grado_dist;Grado II;Total Nacional;30.3823
+2023-03;grado_dist;Grado III;Andalucía;22.1806
+2023-03;grado_dist;Grado III;Aragón;25.9309
+2023-03;grado_dist;Grado III;Asturias, Principado de;19.1821
+2023-03;grado_dist;Grado III;Balears, Illes;21.1295
+2023-03;grado_dist;Grado III;Canarias;29.6359
+2023-03;grado_dist;Grado III;Cantabria;26.581
+2023-03;grado_dist;Grado III;Castilla - La Mancha;24.8991
+2023-03;grado_dist;Grado III;Castilla y León;23.594
+2023-03;grado_dist;Grado III;Cataluña;15.1817
+2023-03;grado_dist;Grado III;Ceuta y Melilla;24.9531
+2023-03;grado_dist;Grado III;Comunitat Valenciana;25.1261
+2023-03;grado_dist;Grado III;Extremadura;23.192
+2023-03;grado_dist;Grado III;Galicia;31.4021
+2023-03;grado_dist;Grado III;Madrid, Comunidad de;25.7283
+2023-03;grado_dist;Grado III;Murcia, Región de;28.1798
+2023-03;grado_dist;Grado III;Navarra, Comunidad Foral de;16.367
+2023-03;grado_dist;Grado III;País Vasco;17.4358
+2023-03;grado_dist;Grado III;Rioja, La;18.2629
+2023-03;grado_dist;Grado III;Total Nacional;22.3483
+2023-03;grado_dist;Sin grado;Andalucía;17.9878
+2023-03;grado_dist;Sin grado;Aragón;16.4021
+2023-03;grado_dist;Sin grado;Asturias, Principado de;20.9737
+2023-03;grado_dist;Sin grado;Balears, Illes;18.0617
+2023-03;grado_dist;Sin grado;Canarias;12.0398
+2023-03;grado_dist;Sin grado;Cantabria;17.7369
+2023-03;grado_dist;Sin grado;Castilla - La Mancha;18.8571
+2023-03;grado_dist;Sin grado;Castilla y León;17.4801
+2023-03;grado_dist;Sin grado;Cataluña;21.9307
+2023-03;grado_dist;Sin grado;Ceuta y Melilla;26.3081
+2023-03;grado_dist;Sin grado;Comunitat Valenciana;14.5066
+2023-03;grado_dist;Sin grado;Extremadura;27.7147
+2023-03;grado_dist;Sin grado;Galicia;9.2861
+2023-03;grado_dist;Sin grado;Madrid, Comunidad de;22.7512
+2023-03;grado_dist;Sin grado;Murcia, Región de;11.7151
+2023-03;grado_dist;Sin grado;Navarra, Comunidad Foral de;24.506
+2023-03;grado_dist;Sin grado;País Vasco;27.273
+2023-03;grado_dist;Sin grado;Rioja, La;26.4888
+2023-03;grado_dist;Sin grado;Total Nacional;19.2607
+2023-03;intensidad;Grado I;Andalucía;10.0887
+2023-03;intensidad;Grado I;Aragón;9.6151
+2023-03;intensidad;Grado I;Asturias, Principado de;19.9453
+2023-03;intensidad;Grado I;Balears, Illes;18.0232
+2023-03;intensidad;Grado I;Canarias;20.2371
+2023-03;intensidad;Grado I;Cantabria;21.9399
+2023-03;intensidad;Grado I;Castilla - La Mancha;17.5606
+2023-03;intensidad;Grado I;Castilla y León;21.1805
+2023-03;intensidad;Grado I;Cataluña;16.2751
+2023-03;intensidad;Grado I;Ceuta y Melilla;20.4036
+2023-03;intensidad;Grado I;Comunitat Valenciana;20.1873
+2023-03;intensidad;Grado I;Extremadura;19.8643
+2023-03;intensidad;Grado I;Galicia;19.9037
+2023-03;intensidad;Grado I;Madrid, Comunidad de;19.9521
+2023-03;intensidad;Grado I;Murcia, Región de;17.8048
+2023-03;intensidad;Grado I;Navarra, Comunidad Foral de;57.2626
+2023-03;intensidad;Grado I;País Vasco;20.5961
+2023-03;intensidad;Grado I;Rioja, La;17.0483
+2023-03;intensidad;Grado I;Total Nacional;16.3385
+2023-03;intensidad;Grado II;Andalucía;40.1243
+2023-03;intensidad;Grado II;Aragón;22.8457
+2023-03;intensidad;Grado II;Asturias, Principado de;43.7605
+2023-03;intensidad;Grado II;Balears, Illes;27.7359
+2023-03;intensidad;Grado II;Canarias;44.118
+2023-03;intensidad;Grado II;Cantabria;34.5112
+2023-03;intensidad;Grado II;Castilla - La Mancha;30.5466
+2023-03;intensidad;Grado II;Castilla y León;43.0457
+2023-03;intensidad;Grado II;Cataluña;25.4888
+2023-03;intensidad;Grado II;Ceuta y Melilla;45.0137
+2023-03;intensidad;Grado II;Comunitat Valenciana;30.8534
+2023-03;intensidad;Grado II;Extremadura;43.6787
+2023-03;intensidad;Grado II;Galicia;44.2693
+2023-03;intensidad;Grado II;Madrid, Comunidad de;34.9637
+2023-03;intensidad;Grado II;Murcia, Región de;34.6246
+2023-03;intensidad;Grado II;Navarra, Comunidad Foral de;95.5557
+2023-03;intensidad;Grado II;País Vasco;27.8806
+2023-03;intensidad;Grado II;Rioja, La;26.7539
+2023-03;intensidad;Grado II;Total Nacional;37.9698
+2023-03;intensidad;Grado III;Andalucía;61.7225
+2023-03;intensidad;Grado III;Aragón;47.1561
+2023-03;intensidad;Grado III;Asturias, Principado de;69.3088
+2023-03;intensidad;Grado III;Balears, Illes;32.4562
+2023-03;intensidad;Grado III;Canarias;69.8062
+2023-03;intensidad;Grado III;Cantabria;43.5633
+2023-03;intensidad;Grado III;Castilla - La Mancha;40.9893
+2023-03;intensidad;Grado III;Castilla y León;70.8933
+2023-03;intensidad;Grado III;Cataluña;35.0508
+2023-03;intensidad;Grado III;Ceuta y Melilla;70.4243
+2023-03;intensidad;Grado III;Comunitat Valenciana;54.9962
+2023-03;intensidad;Grado III;Extremadura;68.8181
+2023-03;intensidad;Grado III;Galicia;68.8997
+2023-03;intensidad;Grado III;Madrid, Comunidad de;51.996
+2023-03;intensidad;Grado III;Murcia, Región de;59.6893
+2023-03;intensidad;Grado III;Navarra, Comunidad Foral de;103.6538
+2023-03;intensidad;Grado III;País Vasco;34.472
+2023-03;intensidad;Grado III;Rioja, La;36.4152
+2023-03;intensidad;Grado III;Total Nacional;58.7192
+2023-03;pendientes;Pendientes de resolución de PIA;Andalucía;88.3412
+2023-03;pendientes;Pendientes de resolución de PIA;Aragón;19.1386
+2023-03;pendientes;Pendientes de resolución de PIA;Asturias, Principado de;52.5951
+2023-03;pendientes;Pendientes de resolución de PIA;Balears, Illes;59.6199
+2023-03;pendientes;Pendientes de resolución de PIA;Canarias;105.4343
+2023-03;pendientes;Pendientes de resolución de PIA;Cantabria;17.5439
+2023-03;pendientes;Pendientes de resolución de PIA;Castilla - La Mancha;20.792
+2023-03;pendientes;Pendientes de resolución de PIA;Castilla y León;0.2417
+2023-03;pendientes;Pendientes de resolución de PIA;Cataluña;175.9171
+2023-03;pendientes;Pendientes de resolución de PIA;Ceuta y Melilla;41.9413
+2023-03;pendientes;Pendientes de resolución de PIA;Comunitat Valenciana;30.1232
+2023-03;pendientes;Pendientes de resolución de PIA;Extremadura;80.2821
+2023-03;pendientes;Pendientes de resolución de PIA;Galicia;27.4013
+2023-03;pendientes;Pendientes de resolución de PIA;Madrid, Comunidad de;40.1509
+2023-03;pendientes;Pendientes de resolución de PIA;Murcia, Región de;121.7035
+2023-03;pendientes;Pendientes de resolución de PIA;Navarra, Comunidad Foral de;24.1471
+2023-03;pendientes;Pendientes de resolución de PIA;País Vasco;82.0515
+2023-03;pendientes;Pendientes de resolución de PIA;Rioja, La;36.8622
+2023-03;pendientes;Pendientes de resolución de PIA;Total Nacional;76.7769
+2023-03;pendientes;Pendientes de resolución de grado;Andalucía;76.053
+2023-03;pendientes;Pendientes de resolución de grado;Aragón;4.5614
+2023-03;pendientes;Pendientes de resolución de grado;Asturias, Principado de;18.9709
+2023-03;pendientes;Pendientes de resolución de grado;Balears, Illes;21.4838
+2023-03;pendientes;Pendientes de resolución de grado;Canarias;143.3962
+2023-03;pendientes;Pendientes de resolución de grado;Cantabria;25.8249
+2023-03;pendientes;Pendientes de resolución de grado;Castilla - La Mancha;8.7335
+2023-03;pendientes;Pendientes de resolución de grado;Castilla y León;18.5732
+2023-03;pendientes;Pendientes de resolución de grado;Cataluña;10.3074
+2023-03;pendientes;Pendientes de resolución de grado;Ceuta y Melilla;7.3897
+2023-03;pendientes;Pendientes de resolución de grado;Comunitat Valenciana;34.0293
+2023-03;pendientes;Pendientes de resolución de grado;Extremadura;10.3584
+2023-03;pendientes;Pendientes de resolución de grado;Galicia;7.9372
+2023-03;pendientes;Pendientes de resolución de grado;Madrid, Comunidad de;0.2925
+2023-03;pendientes;Pendientes de resolución de grado;Murcia, Región de;33.8844
+2023-03;pendientes;Pendientes de resolución de grado;Navarra, Comunidad Foral de;2.8546
+2023-03;pendientes;Pendientes de resolución de grado;País Vasco;4.1469
+2023-03;pendientes;Pendientes de resolución de grado;Rioja, La;0.5554
+2023-03;pendientes;Pendientes de resolución de grado;Total Nacional;30.2035
+2023-03;pendientes;Total pendientes;Andalucía;164.3942
+2023-03;pendientes;Total pendientes;Aragón;23.7
+2023-03;pendientes;Total pendientes;Asturias, Principado de;71.566
+2023-03;pendientes;Total pendientes;Balears, Illes;81.1036
+2023-03;pendientes;Total pendientes;Canarias;248.8305
+2023-03;pendientes;Total pendientes;Cantabria;43.3688
+2023-03;pendientes;Total pendientes;Castilla - La Mancha;29.5254
+2023-03;pendientes;Total pendientes;Castilla y León;18.815
+2023-03;pendientes;Total pendientes;Cataluña;186.2245
+2023-03;pendientes;Total pendientes;Ceuta y Melilla;49.3309
+2023-03;pendientes;Total pendientes;Comunitat Valenciana;64.1524
+2023-03;pendientes;Total pendientes;Extremadura;90.6405
+2023-03;pendientes;Total pendientes;Galicia;35.3385
+2023-03;pendientes;Total pendientes;Madrid, Comunidad de;40.4433
+2023-03;pendientes;Total pendientes;Murcia, Región de;155.5879
+2023-03;pendientes;Total pendientes;Navarra, Comunidad Foral de;27.0017
+2023-03;pendientes;Total pendientes;País Vasco;86.1984
+2023-03;pendientes;Total pendientes;Rioja, La;37.4176
+2023-03;pendientes;Total pendientes;Total Nacional;106.9804
+2023-03;pia_pob;;Andalucía;3.1755
+2023-03;pia_pob;;Aragón;2.8589
+2023-03;pia_pob;;Asturias, Principado de;2.8735
+2023-03;pia_pob;;Balears, Illes;2.2749
+2023-03;pia_pob;;Canarias;1.682
+2023-03;pia_pob;;Cantabria;3.0437
+2023-03;pia_pob;;Castilla - La Mancha;3.291
+2023-03;pia_pob;;Castilla y León;4.8986
+2023-03;pia_pob;;Cataluña;2.456
+2023-03;pia_pob;;Ceuta y Melilla;1.9104
+2023-03;pia_pob;;Comunitat Valenciana;2.7258
+2023-03;pia_pob;;Extremadura;3.1075
+2023-03;pia_pob;;Galicia;2.6088
+2023-03;pia_pob;;Madrid, Comunidad de;2.4392
+2023-03;pia_pob;;Murcia, Región de;2.4874
+2023-03;pia_pob;;Navarra, Comunidad Foral de;2.3107
+2023-03;pia_pob;;País Vasco;2.9557
+2023-03;pia_pob;;Rioja, La;2.709
+2023-03;pia_pob;;Total Nacional;2.8021
+2023-03;pia_ppd;;Andalucía;25.5647
+2023-03;pia_ppd;;Aragón;19.5049
+2023-03;pia_ppd;;Asturias, Principado de;14.9197
+2023-03;pia_ppd;;Balears, Illes;21.8857
+2023-03;pia_ppd;;Canarias;14.8372
+2023-03;pia_ppd;;Cantabria;17.8756
+2023-03;pia_ppd;;Castilla - La Mancha;23.3069
+2023-03;pia_ppd;;Castilla y León;27.6096
+2023-03;pia_ppd;;Cataluña;17.8917
+2023-03;pia_ppd;;Ceuta y Melilla;14.4352
+2023-03;pia_ppd;;Comunitat Valenciana;21.1746
+2023-03;pia_ppd;;Extremadura;20.5468
+2023-03;pia_ppd;;Galicia;14.4555
+2023-03;pia_ppd;;Madrid, Comunidad de;20.4905
+2023-03;pia_ppd;;Murcia, Región de;18.9174
+2023-03;pia_ppd;;Navarra, Comunidad Foral de;18.5825
+2023-03;pia_ppd;;País Vasco;19.3895
+2023-03;pia_ppd;;Rioja, La;19.2019
+2023-03;pia_ppd;;Total Nacional;20.5098
+2023-03;prest_tipo;Atención residencial;Andalucía;6.8986
+2023-03;prest_tipo;Atención residencial;Aragón;8.8156
+2023-03;prest_tipo;Atención residencial;Asturias, Principado de;9.7523
+2023-03;prest_tipo;Atención residencial;Balears, Illes;6.7676
+2023-03;prest_tipo;Atención residencial;Canarias;11.2146
+2023-03;prest_tipo;Atención residencial;Cantabria;18.3486
+2023-03;prest_tipo;Atención residencial;Castilla - La Mancha;13.4496
+2023-03;prest_tipo;Atención residencial;Castilla y León;5.3133
+2023-03;prest_tipo;Atención residencial;Cataluña;16.8191
+2023-03;prest_tipo;Atención residencial;Ceuta y Melilla;4.1647
+2023-03;prest_tipo;Atención residencial;Comunitat Valenciana;7.4635
+2023-03;prest_tipo;Atención residencial;Extremadura;12.9632
+2023-03;prest_tipo;Atención residencial;Galicia;8.2854
+2023-03;prest_tipo;Atención residencial;Madrid, Comunidad de;10.7446
+2023-03;prest_tipo;Atención residencial;Murcia, Región de;10.2889
+2023-03;prest_tipo;Atención residencial;Navarra, Comunidad Foral de;11.9758
+2023-03;prest_tipo;Atención residencial;País Vasco;14.094
+2023-03;prest_tipo;Atención residencial;Rioja, La;13.6221
+2023-03;prest_tipo;Atención residencial;Total Nacional;10.0689
+2023-03;prest_tipo;Ayuda a domicilio;Andalucía;37.2849
+2023-03;prest_tipo;Ayuda a domicilio;Aragón;12.0446
+2023-03;prest_tipo;Ayuda a domicilio;Asturias, Principado de;18.3855
+2023-03;prest_tipo;Ayuda a domicilio;Balears, Illes;4.9637
+2023-03;prest_tipo;Ayuda a domicilio;Canarias;1.2716
+2023-03;prest_tipo;Ayuda a domicilio;Cantabria;5.3005
+2023-03;prest_tipo;Ayuda a domicilio;Castilla - La Mancha;17.6775
+2023-03;prest_tipo;Ayuda a domicilio;Castilla y León;13.6386
+2023-03;prest_tipo;Ayuda a domicilio;Cataluña;14.2497
+2023-03;prest_tipo;Ayuda a domicilio;Ceuta y Melilla;25.9139
+2023-03;prest_tipo;Ayuda a domicilio;Comunitat Valenciana;2.349
+2023-03;prest_tipo;Ayuda a domicilio;Extremadura;2.7008
+2023-03;prest_tipo;Ayuda a domicilio;Galicia;30.9701
+2023-03;prest_tipo;Ayuda a domicilio;Madrid, Comunidad de;21.1231
+2023-03;prest_tipo;Ayuda a domicilio;Murcia, Región de;6.4206
+2023-03;prest_tipo;Ayuda a domicilio;Navarra, Comunidad Foral de;4.8329
+2023-03;prest_tipo;Ayuda a domicilio;País Vasco;6.2885
+2023-03;prest_tipo;Ayuda a domicilio;Rioja, La;27.9647
+2023-03;prest_tipo;Ayuda a domicilio;Total Nacional;18.4097
+2023-03;prest_tipo;Centros de día/noche;Andalucía;3.6266
+2023-03;prest_tipo;Centros de día/noche;Aragón;3.7979
+2023-03;prest_tipo;Centros de día/noche;Asturias, Principado de;6.0264
+2023-03;prest_tipo;Centros de día/noche;Balears, Illes;4.6619
+2023-03;prest_tipo;Centros de día/noche;Canarias;12.8775
+2023-03;prest_tipo;Centros de día/noche;Cantabria;7.2775
+2023-03;prest_tipo;Centros de día/noche;Castilla - La Mancha;3.8521
+2023-03;prest_tipo;Centros de día/noche;Castilla y León;4.9375
+2023-03;prest_tipo;Centros de día/noche;Cataluña;5.6216
+2023-03;prest_tipo;Centros de día/noche;Ceuta y Melilla;1.4808
+2023-03;prest_tipo;Centros de día/noche;Comunitat Valenciana;4.3447
+2023-03;prest_tipo;Centros de día/noche;Extremadura;5.8358
+2023-03;prest_tipo;Centros de día/noche;Galicia;9.9914
+2023-03;prest_tipo;Centros de día/noche;Madrid, Comunidad de;7.0175
+2023-03;prest_tipo;Centros de día/noche;Murcia, Región de;8.1362
+2023-03;prest_tipo;Centros de día/noche;Navarra, Comunidad Foral de;2.5908
+2023-03;prest_tipo;Centros de día/noche;País Vasco;8.2801
+2023-03;prest_tipo;Centros de día/noche;Rioja, La;9.5516
+2023-03;prest_tipo;Centros de día/noche;Total Nacional;5.606
+2023-03;prest_tipo;PE asistencia personal;Andalucía;0.0028
+2023-03;prest_tipo;PE asistencia personal;Aragón;0.0
+2023-03;prest_tipo;PE asistencia personal;Asturias, Principado de;0.0352
+2023-03;prest_tipo;PE asistencia personal;Balears, Illes;0.0
+2023-03;prest_tipo;PE asistencia personal;Canarias;0.0
+2023-03;prest_tipo;PE asistencia personal;Cantabria;0.0
+2023-03;prest_tipo;PE asistencia personal;Castilla - La Mancha;0.0254
+2023-03;prest_tipo;PE asistencia personal;Castilla y León;1.3279
+2023-03;prest_tipo;PE asistencia personal;Cataluña;0.0376
+2023-03;prest_tipo;PE asistencia personal;Ceuta y Melilla;0.0
+2023-03;prest_tipo;PE asistencia personal;Comunitat Valenciana;0.1815
+2023-03;prest_tipo;PE asistencia personal;Extremadura;0.0
+2023-03;prest_tipo;PE asistencia personal;Galicia;0.1246
+2023-03;prest_tipo;PE asistencia personal;Madrid, Comunidad de;0.0382
+2023-03;prest_tipo;PE asistencia personal;Murcia, Región de;0.0084
+2023-03;prest_tipo;PE asistencia personal;Navarra, Comunidad Foral de;0.1598
+2023-03;prest_tipo;PE asistencia personal;País Vasco;7.3209
+2023-03;prest_tipo;PE asistencia personal;Rioja, La;0.0
+2023-03;prest_tipo;PE asistencia personal;Total Nacional;0.5316
+2023-03;prest_tipo;PE cuidados en el entorno familiar;Andalucía;19.8038
+2023-03;prest_tipo;PE cuidados en el entorno familiar;Aragón;44.0869
+2023-03;prest_tipo;PE cuidados en el entorno familiar;Asturias, Principado de;29.3383
+2023-03;prest_tipo;PE cuidados en el entorno familiar;Balears, Illes;45.9429
+2023-03;prest_tipo;PE cuidados en el entorno familiar;Canarias;35.9475
+2023-03;prest_tipo;PE cuidados en el entorno familiar;Cantabria;32.1412
+2023-03;prest_tipo;PE cuidados en el entorno familiar;Castilla - La Mancha;17.2497
+2023-03;prest_tipo;PE cuidados en el entorno familiar;Castilla y León;19.4564
+2023-03;prest_tipo;PE cuidados en el entorno familiar;Cataluña;43.0461
+2023-03;prest_tipo;PE cuidados en el entorno familiar;Ceuta y Melilla;37.9917
+2023-03;prest_tipo;PE cuidados en el entorno familiar;Comunitat Valenciana;51.3965
+2023-03;prest_tipo;PE cuidados en el entorno familiar;Extremadura;17.1687
+2023-03;prest_tipo;PE cuidados en el entorno familiar;Galicia;19.1833
+2023-03;prest_tipo;PE cuidados en el entorno familiar;Madrid, Comunidad de;19.0196
+2023-03;prest_tipo;PE cuidados en el entorno familiar;Murcia, Región de;47.8315
+2023-03;prest_tipo;PE cuidados en el entorno familiar;Navarra, Comunidad Foral de;45.9903
+2023-03;prest_tipo;PE cuidados en el entorno familiar;País Vasco;37.4584
+2023-03;prest_tipo;PE cuidados en el entorno familiar;Rioja, La;9.6205
+2023-03;prest_tipo;PE cuidados en el entorno familiar;Total Nacional;29.742
+2023-03;prest_tipo;PE vinculada al servicio;Andalucía;1.0886
+2023-03;prest_tipo;PE vinculada al servicio;Aragón;16.0473
+2023-03;prest_tipo;PE vinculada al servicio;Asturias, Principado de;9.8553
+2023-03;prest_tipo;PE vinculada al servicio;Balears, Illes;1.9386
+2023-03;prest_tipo;PE vinculada al servicio;Canarias;30.6116
+2023-03;prest_tipo;PE vinculada al servicio;Cantabria;0.6412
+2023-03;prest_tipo;PE vinculada al servicio;Castilla - La Mancha;9.9966
+2023-03;prest_tipo;PE vinculada al servicio;Castilla y León;31.513
+2023-03;prest_tipo;PE vinculada al servicio;Cataluña;9.5086
+2023-03;prest_tipo;PE vinculada al servicio;Ceuta y Melilla;0.0925
+2023-03;prest_tipo;PE vinculada al servicio;Comunitat Valenciana;11.5678
+2023-03;prest_tipo;PE vinculada al servicio;Extremadura;48.1362
+2023-03;prest_tipo;PE vinculada al servicio;Galicia;14.2041
+2023-03;prest_tipo;PE vinculada al servicio;Madrid, Comunidad de;11.0266
+2023-03;prest_tipo;PE vinculada al servicio;Murcia, Región de;2.3369
+2023-03;prest_tipo;PE vinculada al servicio;Navarra, Comunidad Foral de;12.1017
+2023-03;prest_tipo;PE vinculada al servicio;País Vasco;1.4382
+2023-03;prest_tipo;PE vinculada al servicio;Rioja, La;7.5201
+2023-03;prest_tipo;PE vinculada al servicio;Total Nacional;10.7966
+2023-03;prest_tipo;Prevención y promoción de la autonomía;Andalucía;0.1944
+2023-03;prest_tipo;Prevención y promoción de la autonomía;Aragón;7.7233
+2023-03;prest_tipo;Prevención y promoción de la autonomía;Asturias, Principado de;19.9355
+2023-03;prest_tipo;Prevención y promoción de la autonomía;Balears, Illes;9.398
+2023-03;prest_tipo;Prevención y promoción de la autonomía;Canarias;2.9198
+2023-03;prest_tipo;Prevención y promoción de la autonomía;Cantabria;24.8032
+2023-03;prest_tipo;Prevención y promoción de la autonomía;Castilla - La Mancha;9.3068
+2023-03;prest_tipo;Prevención y promoción de la autonomía;Castilla y León;8.2042
+2023-03;prest_tipo;Prevención y promoción de la autonomía;Cataluña;0.0869
+2023-03;prest_tipo;Prevención y promoción de la autonomía;Ceuta y Melilla;13.0264
+2023-03;prest_tipo;Prevención y promoción de la autonomía;Comunitat Valenciana;0.6958
+2023-03;prest_tipo;Prevención y promoción de la autonomía;Extremadura;3.4135
+2023-03;prest_tipo;Prevención y promoción de la autonomía;Galicia;6.6229
+2023-03;prest_tipo;Prevención y promoción de la autonomía;Madrid, Comunidad de;1.9848
+2023-03;prest_tipo;Prevención y promoción de la autonomía;Murcia, Región de;8.7324
+2023-03;prest_tipo;Prevención y promoción de la autonomía;Navarra, Comunidad Foral de;8.5617
+2023-03;prest_tipo;Prevención y promoción de la autonomía;País Vasco;0.8949
+2023-03;prest_tipo;Prevención y promoción de la autonomía;Rioja, La;8.0644
+2023-03;prest_tipo;Prevención y promoción de la autonomía;Total Nacional;3.7469
+2023-03;prest_tipo;Teleasistencia;Andalucía;31.1004
+2023-03;prest_tipo;Teleasistencia;Aragón;7.4844
+2023-03;prest_tipo;Teleasistencia;Asturias, Principado de;6.6714
+2023-03;prest_tipo;Teleasistencia;Balears, Illes;26.3274
+2023-03;prest_tipo;Teleasistencia;Canarias;5.1574
+2023-03;prest_tipo;Teleasistencia;Cantabria;11.4879
+2023-03;prest_tipo;Teleasistencia;Castilla - La Mancha;28.4423
+2023-03;prest_tipo;Teleasistencia;Castilla y León;15.609
+2023-03;prest_tipo;Teleasistencia;Cataluña;10.6303
+2023-03;prest_tipo;Teleasistencia;Ceuta y Melilla;17.3299
+2023-03;prest_tipo;Teleasistencia;Comunitat Valenciana;22.0011
+2023-03;prest_tipo;Teleasistencia;Extremadura;9.7818
+2023-03;prest_tipo;Teleasistencia;Galicia;10.6181
+2023-03;prest_tipo;Teleasistencia;Madrid, Comunidad de;29.0455
+2023-03;prest_tipo;Teleasistencia;Murcia, Región de;16.2451
+2023-03;prest_tipo;Teleasistencia;Navarra, Comunidad Foral de;13.7869
+2023-03;prest_tipo;Teleasistencia;País Vasco;24.2249
+2023-03;prest_tipo;Teleasistencia;Rioja, La;23.6566
+2023-03;prest_tipo;Teleasistencia;Total Nacional;21.0983
+2023-03;ratio_prest;;Andalucía;1.4485
+2023-03;ratio_prest;;Aragón;1.1589
+2023-03;ratio_prest;;Asturias, Principado de;1.2783
+2023-03;ratio_prest;;Balears, Illes;1.6091
+2023-03;ratio_prest;;Canarias;1.1164
+2023-03;ratio_prest;;Cantabria;1.5755
+2023-03;ratio_prest;;Castilla - La Mancha;1.3388
+2023-03;ratio_prest;;Castilla y León;1.3646
+2023-03;ratio_prest;;Cataluña;1.2087
+2023-03;ratio_prest;;Ceuta y Melilla;1.3443
+2023-03;ratio_prest;;Comunitat Valenciana;1.332
+2023-03;ratio_prest;;Extremadura;1.1172
+2023-03;ratio_prest;;Galicia;1.2118
+2023-03;ratio_prest;;Madrid, Comunidad de;1.3503
+2023-03;ratio_prest;;Murcia, Región de;1.2544
+2023-03;ratio_prest;;Navarra, Comunidad Foral de;1.3456
+2023-03;ratio_prest;;País Vasco;1.3817
+2023-03;ratio_prest;;Rioja, La;1.5053
+2023-03;ratio_prest;;Total Nacional;1.3301
+2023-03;resol_sol;;Andalucía;88.5623
+2023-03;resol_sol;;Aragón;91.9505
+2023-03;resol_sol;;Asturias, Principado de;90.1521
+2023-03;resol_sol;;Balears, Illes;90.9749
+2023-03;resol_sol;;Canarias;84.5961
+2023-03;resol_sol;;Cantabria;96.7217
+2023-03;resol_sol;;Castilla - La Mancha;95.2673
+2023-03;resol_sol;;Castilla y León;94.706
+2023-03;resol_sol;;Cataluña;92.5156
+2023-03;resol_sol;;Ceuta y Melilla;95.8059
+2023-03;resol_sol;;Comunitat Valenciana;91.7723
+2023-03;resol_sol;;Extremadura;94.8401
+2023-03;resol_sol;;Galicia;99.1976
+2023-03;resol_sol;;Madrid, Comunidad de;99.9542
+2023-03;resol_sol;;Murcia, Región de;89.6263
+2023-03;resol_sol;;Navarra, Comunidad Foral de;99.7005
+2023-03;resol_sol;;País Vasco;99.5195
+2023-03;resol_sol;;Rioja, La;99.6668
+2023-03;resol_sol;;Total Nacional;93.2384
+2023-03;sol_pob;;Andalucía;5.0061
+2023-03;sol_pob;;Aragón;3.8844
+2023-03;sol_pob;;Asturias, Principado de;4.4492
+2023-03;sol_pob;;Balears, Illes;3.4653
+2023-03;sol_pob;;Canarias;2.6406
+2023-03;sol_pob;;Cantabria;4.0019
+2023-03;sol_pob;;Castilla - La Mancha;4.5113
+2023-03;sol_pob;;Castilla y León;6.2767
+2023-03;sol_pob;;Cataluña;4.6438
+2023-03;sol_pob;;Ceuta y Melilla;2.9753
+2023-03;sol_pob;;Comunitat Valenciana;3.7111
+2023-03;sol_pob;;Extremadura;5.3909
+2023-03;sol_pob;;Galicia;2.9923
+2023-03;sol_pob;;Madrid, Comunidad de;3.3937
+2023-03;sol_pob;;Murcia, Región de;3.7278
+2023-03;sol_pob;;Navarra, Comunidad Foral de;3.2177
+2023-03;sol_pob;;País Vasco;4.9579
+2023-03;sol_pob;;Rioja, La;4.5031
+2023-03;sol_pob;;Total Nacional;4.2336
+2023-03;sol_ppd;;Andalucía;40.3031
+2023-03;sol_ppd;;Aragón;26.5013
+2023-03;sol_ppd;;Asturias, Principado de;23.1005
+2023-03;sol_ppd;;Balears, Illes;33.338
+2023-03;sol_ppd;;Canarias;23.294
+2023-03;sol_ppd;;Cantabria;23.5027
+2023-03;sol_ppd;;Castilla - La Mancha;31.9492
+2023-03;sol_ppd;;Castilla y León;35.3767
+2023-03;sol_ppd;;Cataluña;33.8293
+2023-03;sol_ppd;;Ceuta y Melilla;22.4811
+2023-03;sol_ppd;;Comunitat Valenciana;28.8282
+2023-03;sol_ppd;;Extremadura;35.6448
+2023-03;sol_ppd;;Galicia;16.5803
+2023-03;sol_ppd;;Madrid, Comunidad de;28.5083
+2023-03;sol_ppd;;Murcia, Región de;28.3513
+2023-03;sol_ppd;;Navarra, Comunidad Foral de;25.8758
+2023-03;sol_ppd;;País Vasco;32.5237
+2023-03;sol_ppd;;Rioja, La;31.9182
+2023-03;sol_ppd;;Total Nacional;30.9876
+2023-03;tiempo;Resolución de grado → prestación;Andalucía;190.36
+2023-03;tiempo;Resolución de grado → prestación;Aragón;48.57
+2023-03;tiempo;Resolución de grado → prestación;Asturias, Principado de;123.78
+2023-03;tiempo;Resolución de grado → prestación;Balears, Illes;91.19
+2023-03;tiempo;Resolución de grado → prestación;Canarias;256.45
+2023-03;tiempo;Resolución de grado → prestación;Cantabria;102.29
+2023-03;tiempo;Resolución de grado → prestación;Castilla - La Mancha;73.58
+2023-03;tiempo;Resolución de grado → prestación;Castilla y León;0.01
+2023-03;tiempo;Resolución de grado → prestación;Cataluña;130.25
+2023-03;tiempo;Resolución de grado → prestación;Ceuta;31.09
+2023-03;tiempo;Resolución de grado → prestación;Comunitat Valenciana;52.59
+2023-03;tiempo;Resolución de grado → prestación;Extremadura;172.35
+2023-03;tiempo;Resolución de grado → prestación;Galicia;78.49
+2023-03;tiempo;Resolución de grado → prestación;Madrid, Comunidad de;55.82
+2023-03;tiempo;Resolución de grado → prestación;Melilla;96.17
+2023-03;tiempo;Resolución de grado → prestación;Murcia, Región de;220.1
+2023-03;tiempo;Resolución de grado → prestación;Navarra, Comunidad Foral de;102.34
+2023-03;tiempo;Resolución de grado → prestación;País Vasco;52.16
+2023-03;tiempo;Resolución de grado → prestación;Rioja, La;205.38
+2023-03;tiempo;Resolución de grado → prestación;Total Nacional;103.52
+2023-03;tiempo;Solicitud → prestación;Andalucía;533.31
+2023-03;tiempo;Solicitud → prestación;Aragón;206.68
+2023-03;tiempo;Solicitud → prestación;Asturias, Principado de;259.73
+2023-03;tiempo;Solicitud → prestación;Balears, Illes;223.28
+2023-03;tiempo;Solicitud → prestación;Canarias;915.27
+2023-03;tiempo;Solicitud → prestación;Cantabria;191.37
+2023-03;tiempo;Solicitud → prestación;Castilla - La Mancha;187.07
+2023-03;tiempo;Solicitud → prestación;Castilla y León;123.7
+2023-03;tiempo;Solicitud → prestación;Cataluña;283.25
+2023-03;tiempo;Solicitud → prestación;Ceuta;67.48
+2023-03;tiempo;Solicitud → prestación;Comunitat Valenciana;287.08
+2023-03;tiempo;Solicitud → prestación;Extremadura;367.81
+2023-03;tiempo;Solicitud → prestación;Galicia;371.17
+2023-03;tiempo;Solicitud → prestación;Madrid, Comunidad de;279.51
+2023-03;tiempo;Solicitud → prestación;Melilla;235.81
+2023-03;tiempo;Solicitud → prestación;Murcia, Región de;486.8
+2023-03;tiempo;Solicitud → prestación;Navarra, Comunidad Foral de;175.91
+2023-03;tiempo;Solicitud → prestación;País Vasco;143.32
+2023-03;tiempo;Solicitud → prestación;Rioja, La;252.22
+2023-03;tiempo;Solicitud → prestación;Total Nacional;335.86
+2023-03;tiempo;Solicitud → resolución de grado;Andalucía;340.08
+2023-03;tiempo;Solicitud → resolución de grado;Aragón;155.38
+2023-03;tiempo;Solicitud → resolución de grado;Asturias, Principado de;143.67
+2023-03;tiempo;Solicitud → resolución de grado;Balears, Illes;132.11
+2023-03;tiempo;Solicitud → resolución de grado;Canarias;503.24
+2023-03;tiempo;Solicitud → resolución de grado;Cantabria;95.19
+2023-03;tiempo;Solicitud → resolución de grado;Castilla - La Mancha;121.62
+2023-03;tiempo;Solicitud → resolución de grado;Castilla y León;119.87
+2023-03;tiempo;Solicitud → resolución de grado;Cataluña;170.05
+2023-03;tiempo;Solicitud → resolución de grado;Ceuta;38.28
+2023-03;tiempo;Solicitud → resolución de grado;Comunitat Valenciana;230.95
+2023-03;tiempo;Solicitud → resolución de grado;Extremadura;161.71
+2023-03;tiempo;Solicitud → resolución de grado;Galicia;286.4
+2023-03;tiempo;Solicitud → resolución de grado;Madrid, Comunidad de;144.95
+2023-03;tiempo;Solicitud → resolución de grado;Melilla;148.26
+2023-03;tiempo;Solicitud → resolución de grado;Murcia, Región de;248.01
+2023-03;tiempo;Solicitud → resolución de grado;Navarra, Comunidad Foral de;82.17
+2023-03;tiempo;Solicitud → resolución de grado;País Vasco;88.84
+2023-03;tiempo;Solicitud → resolución de grado;Rioja, La;51.36
+2023-03;tiempo;Solicitud → resolución de grado;Total Nacional;206.05
 2023-04;cuid_edad;90 años o más;Andalucía;0.1866
 2023-04;cuid_edad;90 años o más;Aragón;0.8169
 2023-04;cuid_edad;90 años o más;Asturias, Principado de;0.8364
