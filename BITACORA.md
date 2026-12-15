@@ -1,6 +1,6 @@
 # Bitácora de la vigilancia diaria de medios — Dependencia en Canarias
 
-Registro de la tarea programada «Vigilancia medios dependencia» (nube). Cada ejecución añade una entrada al final.
+Registro de la tarea programada «Vigilancia Dashboard de Dependencia» (nube, antes «Vigilancia medios dependencia»). Cada ejecución añade una entrada al final.
 La bitácora completa del proyecto está en el CLAUDE.md de la carpeta 38-DependenciaCanarias (Google Drive de Sergio), que esta tarea no puede leer.
 
 ## Contexto fijo
