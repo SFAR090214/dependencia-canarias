@@ -35,3 +35,7 @@ El repositorio guarda solo los datos trabajados. Los informes originales del IMS
 - `imserso/ESTADO.json`: para cada informe procesado, su URL, tamaño, sha256 y fecha de proceso.
 - `imserso/BITACORA_IMSERSO.md`: una línea por cada informe nuevo o corregido. La tarea diaria de vigilancia en la nube la lee y avisa por correo.
 - `.github/workflows/imserso.yml`: GitHub Action diaria (06:30 UTC), a mano con «Run workflow» y cada vez que cambian sus scripts. Si no hay novedades no toca nada.
+
+## Publicaciones del Observatorio (`observatorio/PUBLICACIONES.json`)
+
+La tarea diaria en la nube no tiene salida a directoressociales.com, así que `.github/workflows/observatorio.yml` (03:23 y 15:23 UTC, a mano y al cambiar su script) ejecuta `scripts/observatorio/actualiza.py`, que revisa el RSS y los PDF subidos y anota lo nuevo: `entradas` (fecha, título, enlace, PDF enlazados) y `pdf` (fecha, título, URL, páginas y `citas_canarias`, las frases que citan Canarias con su página). No se guardan los PDF. Si no hay novedades no toca nada, y si una fuente falla la ejecución sale en rojo.
